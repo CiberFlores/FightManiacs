@@ -1,0 +1,709 @@
+{
+ "size": [
+  1920,
+  1080
+ ],
+ "scale": 2,
+ "sprites": [
+  {
+   "name": "arch",
+   "x": 532,
+   "y": 599,
+   "w": 856,
+   "h": 341,
+   "glow": true
+  },
+  {
+   "name": "arena_fondo",
+   "x": 0,
+   "y": 0,
+   "w": 1920,
+   "h": 1080,
+   "glow": false
+  },
+  {
+   "name": "art_chest",
+   "x": 1702,
+   "y": 518,
+   "w": 206,
+   "h": 153,
+   "glow": false
+  },
+  {
+   "name": "art_hooded",
+   "x": 1639,
+   "y": 400,
+   "w": 281,
+   "h": 217,
+   "glow": true
+  },
+  {
+   "name": "art_trophy",
+   "x": 1434,
+   "y": 220,
+   "w": 228,
+   "h": 224,
+   "glow": false
+  },
+  {
+   "name": "bar",
+   "x": 0,
+   "y": 946,
+   "w": 1920,
+   "h": 134,
+   "glow": true
+  },
+  {
+   "name": "bar_box",
+   "x": 699,
+   "y": 950,
+   "w": 355,
+   "h": 130,
+   "glow": true
+  },
+  {
+   "name": "base",
+   "x": 225,
+   "y": 766,
+   "w": 1470,
+   "h": 240,
+   "glow": false
+  },
+  {
+   "name": "card_ghost",
+   "x": 1435,
+   "y": 413,
+   "w": 485,
+   "h": 263,
+   "glow": true
+  },
+  {
+   "name": "card_stages",
+   "x": 0,
+   "y": 188,
+   "w": 482,
+   "h": 446,
+   "glow": true
+  },
+  {
+   "name": "card_tournament",
+   "x": 1413,
+   "y": 201,
+   "w": 507,
+   "h": 263,
+   "glow": true
+  },
+  {
+   "name": "chain_l",
+   "x": 251,
+   "y": 759,
+   "w": 539,
+   "h": 164,
+   "glow": false
+  },
+  {
+   "name": "chain_r",
+   "x": 1130,
+   "y": 759,
+   "w": 539,
+   "h": 164,
+   "glow": false
+  },
+  {
+   "name": "fighter_brutus",
+   "x": 415,
+   "y": 106,
+   "w": 627,
+   "h": 974,
+   "glow": false
+  },
+  {
+   "name": "fighter_mira",
+   "x": 952,
+   "y": 178,
+   "w": 647,
+   "h": 902,
+   "glow": false
+  },
+  {
+   "name": "level_tag",
+   "x": 1429,
+   "y": 66,
+   "w": 118,
+   "h": 78,
+   "glow": false
+  },
+  {
+   "name": "plate_arcade",
+   "x": 323,
+   "y": 576,
+   "w": 310,
+   "h": 309,
+   "glow": true
+  },
+  {
+   "name": "plate_ghost",
+   "x": 1123,
+   "y": 487,
+   "w": 275,
+   "h": 236,
+   "glow": true
+  },
+  {
+   "name": "plate_online",
+   "x": 725,
+   "y": 445,
+   "w": 246,
+   "h": 214,
+   "glow": true
+  },
+  {
+   "name": "plate_ranked",
+   "x": 949,
+   "y": 445,
+   "w": 246,
+   "h": 214,
+   "glow": true
+  },
+  {
+   "name": "plate_training",
+   "x": 1287,
+   "y": 576,
+   "w": 310,
+   "h": 309,
+   "glow": true
+  },
+  {
+   "name": "plate_versus",
+   "x": 522,
+   "y": 487,
+   "w": 275,
+   "h": 236,
+   "glow": true
+  },
+  {
+   "name": "play",
+   "x": 677,
+   "y": 642,
+   "w": 566,
+   "h": 220,
+   "glow": true
+  },
+  {
+   "name": "profile",
+   "x": 1293,
+   "y": 0,
+   "w": 445,
+   "h": 163,
+   "glow": true
+  },
+  {
+   "name": "skull",
+   "x": 798,
+   "y": 757,
+   "w": 324,
+   "h": 228,
+   "glow": true
+  },
+  {
+   "name": "tooltip",
+   "x": 599,
+   "y": 851,
+   "w": 392,
+   "h": 153,
+   "glow": true
+  },
+  {
+   "name": "wallet",
+   "x": 1695,
+   "y": 0,
+   "w": 225,
+   "h": 152,
+   "glow": false
+  }
+ ],
+ "logo": [
+  22,
+  2,
+  404,
+  202
+ ],
+ "plates": [
+  {
+   "id": "arcade",
+   "mode": "Arcade",
+   "label": "ARCADE",
+   "icon": "arcade",
+   "lines": 1,
+   "quad": [
+    505.0,
+    592.0,
+    338.0,
+    707.0,
+    462.0,
+    862.0,
+    607.0,
+    714.0
+   ],
+   "iconAt": [
+    470,
+    662
+   ],
+   "iconSize": 74,
+   "labelAt": [
+    492,
+    724
+   ],
+   "rot": -14,
+   "labelSize": 46
+  },
+  {
+   "id": "versus",
+   "mode": "Versus",
+   "label": "VERSUS\nLOCAL",
+   "icon": "duo",
+   "lines": 2,
+   "quad": [
+    710.0,
+    504.0,
+    538.0,
+    577.0,
+    605.0,
+    692.0,
+    775.0,
+    627.0
+   ],
+   "iconAt": [
+    655,
+    560
+   ],
+   "iconSize": 62,
+   "labelAt": [
+    664,
+    612
+   ],
+   "rot": -10,
+   "labelSize": 40
+  },
+  {
+   "id": "online",
+   "mode": "Online",
+   "label": "ONLINE",
+   "icon": "globe",
+   "lines": 1,
+   "quad": [
+    943.0,
+    464.0,
+    744.0,
+    489.0,
+    775.0,
+    622.0,
+    948.0,
+    608.0
+   ],
+   "iconAt": [
+    848,
+    510
+   ],
+   "iconSize": 64,
+   "labelAt": [
+    854,
+    557
+   ],
+   "rot": -5,
+   "labelSize": 40
+  },
+  {
+   "id": "ranked",
+   "mode": "Ranked",
+   "label": "COMPETITIVO",
+   "icon": "laurel",
+   "lines": 1,
+   "quad": [
+    977.0,
+    464.0,
+    1176.0,
+    489.0,
+    1145.0,
+    622.0,
+    972.0,
+    608.0
+   ],
+   "iconAt": [
+    1061,
+    503
+   ],
+   "iconSize": 70,
+   "labelAt": [
+    1060,
+    549
+   ],
+   "rot": 3,
+   "labelSize": 38
+  },
+  {
+   "id": "ghost",
+   "mode": "Ghost",
+   "label": "FANTASMA",
+   "icon": "ghost",
+   "lines": 1,
+   "quad": [
+    1210.0,
+    504.0,
+    1382.0,
+    577.0,
+    1315.0,
+    692.0,
+    1145.0,
+    627.0
+   ],
+   "iconAt": [
+    1266,
+    566
+   ],
+   "iconSize": 60,
+   "labelAt": [
+    1258,
+    617
+   ],
+   "rot": 8,
+   "labelSize": 40
+  },
+  {
+   "id": "training",
+   "mode": "Training",
+   "label": "ENTRENAMIENTO",
+   "icon": "dumbbell",
+   "lines": 1,
+   "quad": [
+    1415.0,
+    592.0,
+    1582.0,
+    707.0,
+    1458.0,
+    862.0,
+    1313.0,
+    714.0
+   ],
+   "iconAt": [
+    1436,
+    668
+   ],
+   "iconSize": 78,
+   "labelAt": [
+    1428,
+    719
+   ],
+   "rot": 5,
+   "labelSize": 36
+  }
+ ],
+ "play": {
+  "poly": [
+   700.0,
+   748.0,
+   764.0,
+   667.0,
+   1156.0,
+   667.0,
+   1220.0,
+   748.0,
+   1158.0,
+   831.0,
+   762.0,
+   831.0
+  ],
+  "labelAt": [
+   960,
+   746
+  ],
+  "labelSize": 118
+ },
+ "tooltip": {
+  "rect": [
+   625,
+   878,
+   340,
+   77
+  ],
+  "pointer": [
+   840,
+   978
+  ],
+  "lockAt": [
+   668,
+   914
+  ],
+  "titleAt": [
+   700,
+   900
+  ],
+  "subAt": [
+   700,
+   927
+  ]
+ },
+ "bar": {
+  "separators": [
+   385,
+   697,
+   1076,
+   1473
+  ],
+  "items": [
+   {
+    "id": "profile",
+    "label": "PERFIL",
+    "icon": "person",
+    "iconAt": [
+     174,
+     1016
+    ],
+    "labelX": 222,
+    "box": []
+   },
+   {
+    "id": "trophies",
+    "label": "LOGROS",
+    "icon": "trophy",
+    "iconAt": [
+     490,
+     1016
+    ],
+    "labelX": 541,
+    "box": []
+   },
+   {
+    "id": "clan",
+    "label": "CLAN",
+    "icon": "lock",
+    "iconAt": [
+     823,
+     1016
+    ],
+    "labelX": 873,
+    "box": [
+     725,
+     976,
+     303,
+     80
+    ]
+   },
+   {
+    "id": "gallery",
+    "label": "GALERÍA",
+    "icon": "picture",
+    "iconAt": [
+     1182,
+     1016
+    ],
+    "labelX": 1238,
+    "box": []
+   },
+   {
+    "id": "options",
+    "label": "OPCIONES",
+    "icon": "gear",
+    "iconAt": [
+     1575,
+     1016
+    ],
+    "labelX": 1636,
+    "box": []
+   }
+  ]
+ },
+ "profile": {
+  "portrait": [
+   1328,
+   20,
+   128,
+   114
+  ],
+  "nameAt": [
+   1458,
+   47
+  ],
+  "rankAt": [
+   1458,
+   73
+  ],
+  "level": [
+   1455,
+   92,
+   66,
+   26
+  ],
+  "bar": [
+   1526,
+   99,
+   156,
+   13
+  ]
+ },
+ "wallet": {
+  "rect": [
+   1722,
+   20,
+   182,
+   106
+  ],
+  "coinAt": [
+   1747,
+   48
+  ],
+  "coinsAt": [
+   1780,
+   48
+  ],
+  "gemAt": [
+   1749,
+   94
+  ],
+  "gemsAt": [
+   1780,
+   94
+  ],
+  "plus": [
+   1858.0,
+   33.0,
+   31.0,
+   31.0,
+   1858.0,
+   79.0,
+   31.0,
+   31.0
+  ]
+ },
+ "cards": [
+  {
+   "id": "stages",
+   "tone": "red",
+   "title": "ESCENARIOS",
+   "sub": "",
+   "tag": "",
+   "icon": "colosseum",
+   "art": "",
+   "art2": "",
+   "window": [
+    42,
+    302,
+    402,
+    200
+   ],
+   "titleAt": [
+    224,
+    270
+   ],
+   "subAt": [],
+   "tagAt": [],
+   "iconAt": [
+    94,
+    258
+   ],
+   "nameAt": [
+    243,
+    537
+   ],
+   "dotsX": [
+    212,
+    239,
+    266,
+    293
+   ],
+   "arrows": [
+    62.0,
+    408.0,
+    431.0,
+    408.0
+   ],
+   "artRect": [],
+   "art2Rect": [],
+   "titleRot": 4,
+   "subRot": 0,
+   "tagRot": 0,
+   "dotsY": 566
+  },
+  {
+   "id": "tournament",
+   "tone": "gold",
+   "title": "TORNEO",
+   "sub": "FIGHT MANIACS",
+   "tag": "EVENTO ESPECIAL",
+   "icon": "",
+   "art": "trophy",
+   "art2": "",
+   "window": [],
+   "titleAt": [
+    1745,
+    330
+   ],
+   "subAt": [
+    1748,
+    373
+   ],
+   "tagAt": [
+    1746,
+    272
+   ],
+   "iconAt": [],
+   "nameAt": [],
+   "dotsX": [],
+   "arrows": [],
+   "artRect": [
+    1466,
+    236,
+    166,
+    182
+   ],
+   "art2Rect": [],
+   "titleRot": -7,
+   "subRot": -6,
+   "tagRot": -8,
+   "dotsY": 0
+  },
+  {
+   "id": "ghost",
+   "tone": "violet",
+   "title": "MODO\nFANTASMA",
+   "sub": "GANA RECOMPENSAS",
+   "tag": "RECOMPENSAS",
+   "icon": "",
+   "art": "hooded",
+   "art2": "chest",
+   "window": [],
+   "titleAt": [
+    1606,
+    551
+   ],
+   "subAt": [
+    1606,
+    612
+   ],
+   "tagAt": [
+    1588,
+    475
+   ],
+   "iconAt": [],
+   "nameAt": [],
+   "dotsX": [],
+   "arrows": [],
+   "artRect": [
+    1688,
+    420,
+    200,
+    170
+   ],
+   "art2Rect": [
+    1724,
+    540,
+    162,
+    104
+   ],
+   "titleRot": -2,
+   "subRot": -2,
+   "tagRot": -2,
+   "dotsY": 0
+  }
+ ]
+}

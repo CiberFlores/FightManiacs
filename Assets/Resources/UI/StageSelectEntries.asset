@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3406a924a6e4c3e4595f5214d060fcdf, type: 3}
+  m_Name: StageSelectEntries
+  m_EditorClassIdentifier: FightManiacs.Presentation::FightManiacs.Presentation.StageSelectEntriesAsset
+  entries:
+  - stage: {fileID: 11400000, guid: 722f4554da5007d4b8b653fc7726a6fa, type: 2}
+    pendingName: 
+    pendingDescription: 
+    pendingAmbience: 
+    pendingAccent: {r: 1, g: 0.35, b: 0.1, a: 1}
+    pendingArt: {fileID: 0}
+  - stage: {fileID: 11400000, guid: 46bd78c25aa8d0e4ab663bbfb61f6f0d, type: 2}
+    pendingName: 
+    pendingDescription: 
+    pendingAmbience: 
+    pendingAccent: {r: 1, g: 0.35, b: 0.1, a: 1}
+    pendingArt: {fileID: 0}
+  - stage: {fileID: 11400000, guid: 7cbe48984c92a084e948cf948179116e, type: 2}
+    pendingName: 
+    pendingDescription: 
+    pendingAmbience: 
+    pendingAccent: {r: 1, g: 0.35, b: 0.1, a: 1}
+    pendingArt: {fileID: 0}
+  - stage: {fileID: 11400000, guid: f889fde798ccbd8468c5036fb4574e4a, type: 2}
+    pendingName: 
+    pendingDescription: 
+    pendingAmbience: 
+    pendingAccent: {r: 1, g: 0.35, b: 0.1, a: 1}
+    pendingArt: {fileID: 0}
+  - stage: {fileID: 0}
+    pendingName: "F\xE1brica Infernal"
+    pendingDescription: "Direcci\xF3n art\xEDstica prevista: metal fundido, maquinaria
+      pesada y fuego."
+    pendingAmbience: "Metal fundido \xB7 maquinaria \xB7 fuego"
+    pendingAccent: {r: 1, g: 0.42, b: 0.08, a: 1}
+    pendingArt: {fileID: 0}
+  - stage: {fileID: 0}
+    pendingName: Laboratorio Quimera
+    pendingDescription: "Direcci\xF3n art\xEDstica prevista: luz turquesa, c\xE1psulas
+      de contenci\xF3n y tecnolog\xEDa."
+    pendingAmbience: "Luz turquesa \xB7 c\xE1psulas \xB7 tecnolog\xEDa"
+    pendingAccent: {r: 0.1, g: 0.95, b: 0.85, a: 1}
+    pendingArt: {fileID: 0}
+  - stage: {fileID: 0}
+    pendingName: Desguace del Juicio
+    pendingDescription: "Direcci\xF3n art\xEDstica prevista: autom\xF3viles, chatarra,
+      gr\xFAas y polvo."
+    pendingAmbience: "Chatarra \xB7 gr\xFAas \xB7 polvo"
+    pendingAccent: {r: 1, g: 0.62, b: 0.2, a: 1}
+    pendingArt: {fileID: 0}

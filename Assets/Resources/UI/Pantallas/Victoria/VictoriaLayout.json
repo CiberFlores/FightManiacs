@@ -1,0 +1,81 @@
+{
+ "size": [
+  1920,
+  1080
+ ],
+ "scale": 2,
+ "sprites": [
+  {
+   "name": "boton",
+   "x": 1039,
+   "y": 861,
+   "w": 712,
+   "h": 176,
+   "glow": true
+  },
+  {
+   "name": "boton_sel",
+   "x": 181,
+   "y": 855,
+   "w": 874,
+   "h": 188,
+   "glow": true
+  },
+  {
+   "name": "ficha",
+   "x": 757,
+   "y": 597,
+   "w": 768,
+   "h": 212,
+   "glow": true
+  },
+  {
+   "name": "ficha_marco",
+   "x": 770,
+   "y": 597,
+   "w": 246,
+   "h": 206,
+   "glow": true
+  },
+  {
+   "name": "franja",
+   "x": 458,
+   "y": 0,
+   "w": 1008,
+   "h": 98,
+   "glow": true
+  },
+  {
+   "name": "ganador",
+   "x": 777,
+   "y": 455,
+   "w": 498,
+   "h": 142,
+   "glow": true
+  },
+  {
+   "name": "stat",
+   "x": 1359,
+   "y": 157,
+   "w": 561,
+   "h": 124,
+   "glow": true
+  },
+  {
+   "name": "titulo",
+   "x": 533,
+   "y": 19,
+   "w": 851,
+   "h": 514,
+   "glow": true
+  },
+  {
+   "name": "titulo_vacio",
+   "x": 533,
+   "y": 19,
+   "w": 851,
+   "h": 514,
+   "glow": true
+  }
+ ]
+}
