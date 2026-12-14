@@ -1,0 +1,145 @@
+{
+ "size": [
+  1920,
+  1080
+ ],
+ "scale": 2,
+ "sprites": [
+  {
+   "name": "aspecto",
+   "x": 1405,
+   "y": 282,
+   "w": 515,
+   "h": 146,
+   "glow": false
+  },
+  {
+   "name": "aspecto_sel",
+   "x": 1405,
+   "y": 282,
+   "w": 515,
+   "h": 146,
+   "glow": true
+  },
+  {
+   "name": "aspectos",
+   "x": 1392,
+   "y": 209,
+   "w": 528,
+   "h": 726,
+   "glow": true
+  },
+  {
+   "name": "cab_corto",
+   "x": 0,
+   "y": 455,
+   "w": 324,
+   "h": 116,
+   "glow": true
+  },
+  {
+   "name": "cab_largo",
+   "x": 0,
+   "y": 223,
+   "w": 494,
+   "h": 116,
+   "glow": true
+  },
+  {
+   "name": "caja_icono",
+   "x": 18,
+   "y": 304,
+   "w": 126,
+   "h": 116,
+   "glow": true
+  },
+  {
+   "name": "equipado",
+   "x": 1760,
+   "y": 320,
+   "w": 150,
+   "h": 88,
+   "glow": true
+  },
+  {
+   "name": "flecha_l",
+   "x": 371,
+   "y": 103,
+   "w": 125,
+   "h": 134,
+   "glow": true
+  },
+  {
+   "name": "flecha_r",
+   "x": 1424,
+   "y": 103,
+   "w": 125,
+   "h": 134,
+   "glow": true
+  },
+  {
+   "name": "info",
+   "x": 0,
+   "y": 217,
+   "w": 498,
+   "h": 718,
+   "glow": true
+  },
+  {
+   "name": "marco_retrato",
+   "x": 456,
+   "y": 91,
+   "w": 170,
+   "h": 139,
+   "glow": false
+  },
+  {
+   "name": "marco_retrato_sel",
+   "x": 456,
+   "y": 91,
+   "w": 170,
+   "h": 139,
+   "glow": true
+  },
+  {
+   "name": "nombre",
+   "x": 596,
+   "y": 805,
+   "w": 714,
+   "h": 130,
+   "glow": true
+  },
+  {
+   "name": "pantalla_l",
+   "x": 468,
+   "y": 206,
+   "w": 358,
+   "h": 326,
+   "glow": false
+  },
+  {
+   "name": "pantalla_r",
+   "x": 1094,
+   "y": 206,
+   "w": 358,
+   "h": 326,
+   "glow": false
+  },
+  {
+   "name": "selector",
+   "x": 430,
+   "y": 83,
+   "w": 1052,
+   "h": 162,
+   "glow": true
+  },
+  {
+   "name": "titulo",
+   "x": 677,
+   "y": 0,
+   "w": 565,
+   "h": 104,
+   "glow": true
+  }
+ ]
+}
