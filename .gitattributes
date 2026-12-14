@@ -1,0 +1,69 @@
+# Fight Maniacs · normalización de finales de línea y binarios
+
+# Por defecto: Git detecta texto y lo guarda con LF en el repositorio.
+* text=auto
+
+# Código y documentación
+*.cs        text diff=csharp
+*.shader    text
+*.hlsl      text
+*.cginc     text
+*.compute   text
+*.uss       text
+*.uxml      text
+*.json      text
+*.md        text
+*.csv       text
+*.inputactions text
+
+# YAML serializado de Unity (Force Text): siempre LF
+*.unity     text eol=lf
+*.prefab    text eol=lf
+*.asset     text eol=lf
+*.meta      text eol=lf
+*.mat       text eol=lf
+*.anim      text eol=lf
+*.controller text eol=lf
+*.overrideController text eol=lf
+*.physicMaterial text eol=lf
+*.physicsMaterial2D text eol=lf
+*.playable  text eol=lf
+*.mask      text eol=lf
+*.brush     text eol=lf
+*.flare     text eol=lf
+*.fontsettings text eol=lf
+*.guiskin   text eol=lf
+*.giparams  text eol=lf
+*.renderTexture text eol=lf
+*.spriteatlas text eol=lf
+*.spriteatlasv2 text eol=lf
+*.terrainlayer text eol=lf
+*.mixer     text eol=lf
+*.shadervariants text eol=lf
+*.preset    text eol=lf
+*.wlt       text eol=lf
+
+# Binarios (sin diff ni conversión de líneas)
+*.png   binary
+*.jpg   binary
+*.jpeg  binary
+*.tga   binary
+*.psd   binary
+*.tif   binary
+*.tiff  binary
+*.exr   binary
+*.hdr   binary
+*.fbx   binary
+*.obj   binary
+*.blend binary
+*.wav   binary
+*.mp3   binary
+*.ogg   binary
+*.aif   binary
+*.mp4   binary
+*.mov   binary
+*.ttf   binary
+*.otf   binary
+*.dll   binary
+*.so    binary
+*.a     binary

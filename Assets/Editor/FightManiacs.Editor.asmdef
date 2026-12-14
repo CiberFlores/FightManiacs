@@ -1,0 +1,27 @@
+{
+    "name": "FightManiacs.Editor",
+    "rootNamespace": "FightManiacs.EditorTools",
+    "references": [
+        "FightManiacs.Sim",
+        "FightManiacs.Runtime",
+        "MoreMountains.Tools",
+        "DamageNumbersPro",
+        "Unity.TextMeshPro",
+        "FightManiacs.Input",
+        "FightManiacs.Presentation",
+        "Unity.InputSystem",
+        "Unity.RenderPipelines.Core.Runtime",
+        "Unity.RenderPipelines.Universal.Runtime"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

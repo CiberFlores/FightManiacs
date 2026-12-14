@@ -1,0 +1,32 @@
+{
+    "name": "FightManiacs.Tests.Net.EditMode",
+    "rootNamespace": "FightManiacs.Tests.Net",
+    "references": [
+        "UnityEngine.TestRunner",
+        "UnityEditor.TestRunner",
+        "FightManiacs.Sim",
+        "FightManiacs.Runtime",
+        "FightManiacs.Net",
+        "Fusion.Unity"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": [
+        "nunit.framework.dll",
+        "Fusion.Runtime.dll",
+        "Fusion.Common.dll",
+        "Fusion.Sockets.dll",
+        "Fusion.Log.dll",
+        "Fusion.Realtime.dll"
+    ],
+    "autoReferenced": false,
+    "defineConstraints": [
+        "UNITY_INCLUDE_TESTS"
+    ],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

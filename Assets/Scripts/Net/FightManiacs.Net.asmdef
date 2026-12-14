@@ -1,0 +1,19 @@
+{
+    "name": "FightManiacs.Net",
+    "rootNamespace": "FightManiacs.Net",
+    "references": [
+        "FightManiacs.Sim",
+        "FightManiacs.Runtime",
+        "Fusion.Unity",
+        "Photon.Realtime"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": true,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

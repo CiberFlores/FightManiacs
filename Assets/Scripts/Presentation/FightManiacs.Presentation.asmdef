@@ -1,0 +1,26 @@
+{
+    "name": "FightManiacs.Presentation",
+    "rootNamespace": "FightManiacs.Presentation",
+    "references": [
+        "FightManiacs.Sim",
+        "FightManiacs.Runtime",
+        "FightManiacs.Net",
+        "MoreMountains.Tools",
+        "DamageNumbersPro",
+        "Unity.TextMeshPro",
+        "FightManiacs.Input",
+        "Unity.InputSystem",
+        "UnityEngine.UI",
+        "Unity.RenderPipelines.Core.Runtime",
+        "Unity.RenderPipelines.Universal.Runtime"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

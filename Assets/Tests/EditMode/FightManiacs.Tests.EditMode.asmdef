@@ -1,0 +1,32 @@
+{
+    "name": "FightManiacs.Tests.EditMode",
+    "rootNamespace": "FightManiacs.Tests",
+    "references": [
+        "UnityEngine.TestRunner",
+        "UnityEditor.TestRunner",
+        "Unity.InputSystem",
+        "Unity.InputSystem.TestFramework",
+        "FightManiacs.Sim",
+        "FightManiacs.Runtime",
+        "MoreMountains.Tools",
+        "DamageNumbersPro",
+        "Unity.TextMeshPro",
+        "FightManiacs.Input",
+        "FightManiacs.Presentation"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": [
+        "nunit.framework.dll"
+    ],
+    "autoReferenced": false,
+    "defineConstraints": [
+        "UNITY_INCLUDE_TESTS"
+    ],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

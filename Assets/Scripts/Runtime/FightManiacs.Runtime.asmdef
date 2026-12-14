@@ -1,0 +1,16 @@
+{
+    "name": "FightManiacs.Runtime",
+    "rootNamespace": "FightManiacs.Runtime",
+    "references": [
+        "FightManiacs.Sim"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

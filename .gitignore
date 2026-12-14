@@ -1,0 +1,122 @@
+# =====================================================================
+# Fight Maniacs · .gitignore para Unity 6000.5.5f1
+# Se versiona: Assets (+ .meta), Packages, ProjectSettings,
+# CLAUDE.md, docs/ y .claude/ (Skills y agentes opcionales).
+# =====================================================================
+
+# --- Carpetas que Unity regenera ---------------------------------------
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# --- Builds --------------------------------------------------------------
+/[Bb]uild/
+/[Bb]uilds/
+/[Bb]uild[Ss]/
+*.apk
+*.aab
+*.app
+*.unitypackage
+
+# Los .meta de Assets SIEMPRE se versionan (solo se omiten si su asset
+# también está ignorado por una regla anterior).
+!/[Aa]ssets/**/*.meta
+
+# --- Archivos generados por Unity ----------------------------------------
+/[Aa]ssets/[Ss]treamingAssets/aa.meta
+/[Aa]ssets/[Ss]treamingAssets/aa/*
+/[Aa]ssets/SceneDependencyCache*
+# Escenas de recuperación que Unity guarda tras un cierre inesperado (se conservan en disco, no se versionan).
+/[Aa]ssets/_Recovery/
+/[Aa]ssets/_Recovery.meta
+# Copias automáticas de Blender.
+*.blend1
+/[Aa]ssets/InitTestScene*.unity*
+/[Aa]ssets/AddressableAssetsData/*/*.bin*
+sysinfo.txt
+crashlytics-build.properties
+ExportedObj/
+
+# --- IDE: Visual Studio / Rider / VS Code ---------------------------------
+# Unity regenera los proyectos y la solución al abrir el IDE.
+.vs/
+.idea/
+.vscode/
+.consulo/
+*.csproj
+*.unityproj
+*.sln
+*.slnx
+*.suo
+*.user
+*.userprefs
+*.tmp
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+/[Aa]ssets/Plugins/Editor/JetBrains*
+.gradle/
+
+# --- Sistema operativo -----------------------------------------------------
+Thumbs.db
+ehthumbs.db
+desktop.ini
+.DS_Store
+$RECYCLE.BIN/
+
+# --- Configuración local de Claude Code (permisos personales) -------------
+.claude/settings.local.json
+.claude/**/*.local.*
+CLAUDE.local.md
+
+# --- Credenciales y archivos sensibles ----------------------------------
+.env
+.env.*
+*.keystore
+*.jks
+*.p12
+*.pfx
+*.pem
+*.key
+*.cer
+*.mobileprovision
+secrets/
+credentials*.json
+
+# Complementos locales y material de terceros
+/Assets/Feel/
+/Assets/Feel.meta
+/Assets/DamageNumbersPro/
+/Assets/DamageNumbersPro.meta
+/Assets/Photon/
+/Assets/Photon.meta
+/Assets/Art/Animations/Mixamo/
+/Assets/Art/Animations/Mixamo.meta
+/Assets/Art/Animations/Derived/
+/Assets/Art/Animations/Derived.meta
+/Assets/Art/Animations/Plantel/
+/Assets/Art/Animations/Plantel.meta
+/Assets/Art/Animations/LingFong/
+/Assets/Art/Animations/LingFong.meta
+/Assets/Art/Animations/Brutus/
+/Assets/Art/Animations/Brutus.meta
+/Assets/Art/Characters/Prototypes/
+/Assets/Art/Characters/Prototypes.meta
+/Assets/Diagnostico/
+/Assets/Diagnostico.meta
+/Assets/_Recovery/
+/Assets/_Recovery.meta
+/.claude/
+/Diagnostico/
+/docs/*/
