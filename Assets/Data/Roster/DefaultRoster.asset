@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3133dda5844f18e49a08a8eefdc04ee5, type: 3}
+  m_Name: DefaultRoster
+  m_EditorClassIdentifier: FightManiacs.Runtime::FightManiacs.Runtime.RosterAsset
+  fighters:
+  - {fileID: 11400000, guid: abf9e7f5bb717ec4aae6bd692cea9156, type: 2}
+  - {fileID: 11400000, guid: 0f87024b1eac1e0478c7d38e2843c361, type: 2}
+  - {fileID: 11400000, guid: 516e7c008d917fa44987631218114f71, type: 2}
+  - {fileID: 11400000, guid: fec1b6ff903a8264a846bd42679b01fd, type: 2}
+  - {fileID: 11400000, guid: 086f1e458c0259241af8e0bd74b45795, type: 2}
+  - {fileID: 11400000, guid: 6496a9fb27886cd41a1586b291721547, type: 2}
+  - {fileID: 11400000, guid: dfdd627ace873384b9a7676df1e087fe, type: 2}
+  - {fileID: 11400000, guid: 345630859b387b54d9ce2a6fa213e3e8, type: 2}
+  - {fileID: 11400000, guid: 868807e749d527a4e840ca7cb029d3a9, type: 2}
+  - {fileID: 11400000, guid: 098fc0a68c67b3b44a2bc7dc817ef729, type: 2}
+  - {fileID: 11400000, guid: 90f09c5d471583c4ba05f6943fb6c3e6, type: 2}
+  selectTaunt: {fileID: -623603649343465320, guid: 19630bb5183d78646bba64d244cfc69c, type: 3}
+  randomPortrait: {fileID: 21300000, guid: e36121da0641314418ad19d6fd8aa65b, type: 3}

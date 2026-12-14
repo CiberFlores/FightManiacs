@@ -1,0 +1,120 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8f879b93569d68f45bb7ab0c7fbb88fd, type: 3}
+  m_Name: TipCatalog
+  m_EditorClassIdentifier: FightManiacs.Presentation::FightManiacs.Presentation.TipCatalogAsset
+  tips:
+  - id: block
+    modes: 0
+    device: 0
+    lines:
+    - language: es
+      text: "Mant\xE9n atr\xE1s para bloquear de pie y abajo + atr\xE1s para bloquear
+        los golpes bajos."
+    - language: en
+      text: Hold back to block standing and down-back to block low attacks.
+  - id: sidestep
+    modes: 0
+    device: 0
+    lines:
+    - language: es
+      text: Los desplazamientos laterales te ayudan a controlar el espacio y a esquivar
+        golpes lineales.
+    - language: en
+      text: Sidesteps help you control space and dodge linear attacks.
+  - id: training
+    modes: 3
+    device: 0
+    lines:
+    - language: es
+      text: 'Practica tus combos en el modo Entrenamiento: el panel mide la ventaja
+        real de cada ataque.'
+    - language: en
+      text: 'Practice your combos in Training mode: the panel measures each attack''s
+        real advantage.'
+  - id: recovery
+    modes: 0
+    device: 0
+    lines:
+    - language: es
+      text: "Observa la recuperaci\xF3n del rival antes de contraatacar: un ataque
+        fallado se puede castigar."
+    - language: en
+      text: 'Watch your rival''s recovery before countering: a whiffed attack can
+        be punished.'
+  - id: fast
+    modes: 0
+    device: 0
+    lines:
+    - language: es
+      text: "Los ataques r\xE1pidos pueden interrumpir movimientos lentos."
+    - language: en
+      text: Fast attacks can interrupt slow moves.
+  - id: throw
+    modes: 0
+    device: 0
+    lines:
+    - language: es
+      text: "Si te agarran, pulsa a tiempo el bot\xF3n de escape para soltarte."
+    - language: en
+      text: If you are grabbed, press the escape button in time to break free.
+  - id: parry
+    modes: 0
+    device: 0
+    lines:
+    - language: es
+      text: 'Algunos luchadores pueden desviar golpes con la parada: la altura del
+        golpe importa.'
+    - language: en
+      text: 'Some fighters can parry strikes: the height of the attack matters.'
+  - id: juggle
+    modes: 0
+    device: 0
+    lines:
+    - language: es
+      text: "Un lanzador deja al rival en el aire, pero los combos a\xE9reos tienen
+        un l\xEDmite de golpes."
+  - id: counter
+    modes: 0
+    device: 0
+    lines:
+    - language: es
+      text: "Golpear mientras el rival prepara un ataque produce un contraataque
+        con m\xE1s da\xF1o."
+  - id: backdash
+    modes: 0
+    device: 0
+    lines:
+    - language: es
+      text: "Pulsa atr\xE1s dos veces para retroceder r\xE1pido: los primeros frames
+        son invulnerables."
+  - id: pause
+    modes: 0
+    device: 0
+    lines:
+    - language: es
+      text: "Pausa con {PAUSE}; desde ah\xED puedes pedir la revancha o volver a
+        la selecci\xF3n."
+  - id: cpu
+    modes: 2
+    device: 0
+    lines:
+    - language: es
+      text: "Sube el nivel de la CPU desde el men\xFA principal cuando domines al
+        rival."
+  - id: record
+    modes: 4
+    device: 2
+    lines:
+    - language: es
+      text: "Con teclado: F11 graba tus entradas y F12 las reproduce con el mu\xF1eco
+        para practicar castigos."

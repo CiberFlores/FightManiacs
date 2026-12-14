@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9efe518fc76a9294faf081c35ddc2dcc, type: 3}
+  m_Name: Mira
+  m_EditorClassIdentifier: FightManiacs.Runtime::FightManiacs.Runtime.FighterDefinitionAsset
+  displayName: Mira
+  styleName: "T\xE9cnica"
+  martialArts: Capoeira
+  description: 'Escurridizo y preciso. No se queda quieto: desde la ginga mezcla
+    martelos, meia lua y armadas para confundir la defensa del rival.'
+  stats: {fileID: 11400000, guid: 4880af31ada34804a9afc9bffdb60013, type: 2}
+  clipSet: {fileID: 11400000, guid: 8aabf26d45b8d3945b9ace3f36365adb, type: 2}
+  model: {fileID: 1946174439026688602, guid: 4cb73e491727eb24f9596e2037eba796, type: 3}
+  primaryColor: {r: 0.7, g: 0.42, b: 0.92, a: 1}
+  visualScale: 1
+  portrait: {fileID: 21300000, guid: c25a8ee2144276047ab1a3046158796f, type: 3}
+  combatIcon: {fileID: 21300000, guid: f5f4bf1136b13674bb72fedf0763e81b, type: 3}
+  accentColor: {r: 0, g: 0, b: 0, a: 0}
+  usesEnergyMeter: 0
+  vsImage: {fileID: 0}
+  selectionPortrait: {fileID: 21300000, guid: c25a8ee2144276047ab1a3046158796f, type: 3}
+  quote: 
+  fighterId: mira
+  visualReferences: 
+  presentationText: 
+  victory:
+    feminine: 0
+    victoryClip: {fileID: 0}
+    defeatClip: {fileID: 0}
+    celebrationSeconds: 0
+    cameraDistance: 0
+    cameraHeight: 0
+    focusHeight: 0
+    sideOffset: 0
+    yawToCamera: 0
+    secondaryColor: {r: 0, g: 0, b: 0, a: 0}
+    signatureSound: 
+    customFeel: {fileID: 0}
+  shownName: Flavio Oliveira
+  basicMovesOnly: 0

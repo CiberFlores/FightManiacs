@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 872a0405ea263ca45be7f7fc72d3a371, type: 3}
+  m_Name: FlavioTripoStats
+  m_EditorClassIdentifier: FightManiacs.Runtime::FightManiacs.Runtime.FighterStatsAsset
+  walkForwardSpeed: 38
+  walkBackSpeed: 30
+  sidestepSpeed: 40
+  radius: 290
+  headY: 1600
+  headRadius: 130
+  torsoY: 1150
+  torsoRadius: 220
+  legsY: 500
+  legsRadius: 200
+  button1Move: {fileID: 11400000, guid: b0a5c72f7b12af14980677dc2b9cb401, type: 2}
+  button2Move: {fileID: 11400000, guid: b058a678b0868cd4db2ba1b3c18f8dd6, type: 2}
+  button3Move: {fileID: 11400000, guid: 8d614a96bfe94ec4ca886e193bc9605f, type: 2}
+  button4Move: {fileID: 11400000, guid: 630300ee22a90e6468b7b38d19d67e79, type: 2}
+  special1Move: {fileID: 11400000, guid: 77dff44347f9194419545610b1cf3f59, type: 2}
+  special2Move: {fileID: 11400000, guid: 878c45e9681e6a649a4c4ed154e90427, type: 2}
+  special3Move: {fileID: 0}
+  variantMoves:
+  - {fileID: 11400000, guid: bed558de7246910439421715afa72011, type: 2}
+  - {fileID: 11400000, guid: fff63294c8826cc46a022d16033f72a3, type: 2}
+  - {fileID: 11400000, guid: f162fb7d9f7372347a2decc318971351, type: 2}
+  - {fileID: 11400000, guid: 2ccec1652fdc0da4781af91ab38549a3, type: 2}
+  - {fileID: 11400000, guid: d500fba09fe69a0439d53da06f1219d1, type: 2}
+  - {fileID: 11400000, guid: c32ad761e0ed41940a2df0fd9ec1c3f5, type: 2}
+  - {fileID: 11400000, guid: 3fad01735720b5141aad3d105cc9a242, type: 2}
+  - {fileID: 11400000, guid: d039c3d3674bc624a9ba65df442bc8a7, type: 2}

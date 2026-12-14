@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 872a0405ea263ca45be7f7fc72d3a371, type: 3}
+  m_Name: Kaito
+  m_EditorClassIdentifier: FightManiacs.Runtime::FightManiacs.Runtime.FighterStatsAsset
+  walkForwardSpeed: 42
+  walkBackSpeed: 32
+  sidestepSpeed: 30
+  radius: 270
+  headY: 1550
+  headRadius: 120
+  torsoY: 1100
+  torsoRadius: 200
+  legsY: 480
+  legsRadius: 185
+  button1Move: {fileID: 11400000, guid: 776058479ad34174ba4034bfff93d824, type: 2}
+  button2Move: {fileID: 11400000, guid: d2698ea776c5459489b92e85b149cc28, type: 2}
+  button3Move: {fileID: 11400000, guid: 1a0d90c32021709439e8c020c44df617, type: 2}
+  button4Move: {fileID: 11400000, guid: b20502f566c8fb444aadd536e9f31611, type: 2}
+  special1Move: {fileID: 11400000, guid: 0010622e953735a4b85be2a2f6e35635, type: 2}
+  special2Move: {fileID: 11400000, guid: 9d517457148b75249ba3795f5a0d8892, type: 2}
+  special3Move: {fileID: 0}
+  variantMoves:
+  - {fileID: 11400000, guid: 38aa08e301862b748a033b2a55be1c3d, type: 2}
+  - {fileID: 11400000, guid: 5e0f01c9e1c3070468254fc00450b087, type: 2}
+  - {fileID: 11400000, guid: f28e083eab3c6144f85fd28a882bd9af, type: 2}
+  - {fileID: 11400000, guid: 8d6fd48e1a9988941a1374894b6a22fc, type: 2}
+  - {fileID: 11400000, guid: a5bca2c834a12f84b96dd8f435e24cd7, type: 2}
+  - {fileID: 11400000, guid: 314c775c2f7518d429520953d1d44f1e, type: 2}
+  - {fileID: 11400000, guid: b7d958884c24d664e833c9496346c77a, type: 2}
+  - {fileID: 11400000, guid: 192e9c72a8ecb164c93ce33da8556515, type: 2}
+  - {fileID: 11400000, guid: e892dc768a3d8c44bbf46c155f16afc9, type: 2}
+  - {fileID: 11400000, guid: f26899fc615ee864f80d9935215bf97c, type: 2}
+  - {fileID: 11400000, guid: 6b4a0e7d0ebe26c4b8e048f401673886, type: 2}
+  - {fileID: 11400000, guid: 9c13d302e6d10ee4bb312bf398084d1d, type: 2}

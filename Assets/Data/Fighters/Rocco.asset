@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 872a0405ea263ca45be7f7fc72d3a371, type: 3}
+  m_Name: Rocco
+  m_EditorClassIdentifier: FightManiacs.Runtime::FightManiacs.Runtime.FighterStatsAsset
+  walkForwardSpeed: 38
+  walkBackSpeed: 30
+  sidestepSpeed: 22
+  radius: 290
+  headY: 1600
+  headRadius: 130
+  torsoY: 1150
+  torsoRadius: 220
+  legsY: 500
+  legsRadius: 200
+  button1Move: {fileID: 11400000, guid: ddf939a3cd7457c40b885640131d9029, type: 2}
+  button2Move: {fileID: 11400000, guid: 4cbb46529936fc04f8475d3b05dd6de7, type: 2}
+  button3Move: {fileID: 11400000, guid: a4e9b23e4b3869b48a6b7ac857e7969e, type: 2}
+  button4Move: {fileID: 11400000, guid: b93bcee6184655540a518127e07145ec, type: 2}
+  special1Move: {fileID: 11400000, guid: 38bcda0c158b6934fad59689310d1d7a, type: 2}
+  special2Move: {fileID: 11400000, guid: d477a4bb41fe0af48aedb9a4f8946b82, type: 2}
+  special3Move: {fileID: 11400000, guid: 1af191d806ed95d4ca85595264c51671, type: 2}
+  variantMoves:
+  - {fileID: 11400000, guid: be781f192c41f5946903f1d2cf990294, type: 2}
+  - {fileID: 11400000, guid: ee0017a917bcdfa45b521940f014c9dc, type: 2}
+  - {fileID: 11400000, guid: d9557705832e5e84d8d2d57f03bcfb9d, type: 2}
+  - {fileID: 11400000, guid: d2545fd864da460428478140d3adcf90, type: 2}

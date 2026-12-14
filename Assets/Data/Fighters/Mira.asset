@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 872a0405ea263ca45be7f7fc72d3a371, type: 3}
+  m_Name: Mira
+  m_EditorClassIdentifier: FightManiacs.Runtime::FightManiacs.Runtime.FighterStatsAsset
+  walkForwardSpeed: 38
+  walkBackSpeed: 30
+  sidestepSpeed: 40
+  radius: 290
+  headY: 1600
+  headRadius: 130
+  torsoY: 1150
+  torsoRadius: 220
+  legsY: 500
+  legsRadius: 200
+  button1Move: {fileID: 11400000, guid: 5e97d46dfaa2ca14f9264038214b3fea, type: 2}
+  button2Move: {fileID: 11400000, guid: 6648b292fa70d24438245294f2156169, type: 2}
+  button3Move: {fileID: 11400000, guid: dc74e8ae2d6c0a74d909ee2e1c1c8e69, type: 2}
+  button4Move: {fileID: 11400000, guid: 10151f73dad75254e8e2a2b38111b0df, type: 2}
+  special1Move: {fileID: 11400000, guid: 9c63546c5ae9f804c888eec2e308cf79, type: 2}
+  special2Move: {fileID: 11400000, guid: 8eb348520778b654ea243afb17e0ffb6, type: 2}
+  special3Move: {fileID: 11400000, guid: 7fbc78dde3443dc4aadd20f2b798b9e7, type: 2}
+  variantMoves:
+  - {fileID: 11400000, guid: 56ee5debdd2d40b48bc94e0cea871367, type: 2}
+  - {fileID: 11400000, guid: 62ca9bbbecb5a194fb1884bfffab1502, type: 2}
+  - {fileID: 11400000, guid: c14d8ff01fa618a448d7014e2ba304e6, type: 2}
+  - {fileID: 11400000, guid: 9247aac7b20f8a34bbed6c6e68d02aae, type: 2}
+  - {fileID: 11400000, guid: 272c0685732e21c4d909c30ae6646bc4, type: 2}
+  - {fileID: 11400000, guid: dcc9617d1fc10d947a7094b3152f6f16, type: 2}
+  - {fileID: 11400000, guid: d161e8d23cc65044c92c2003cd54c822, type: 2}
+  - {fileID: 11400000, guid: d039c3d3674bc624a9ba65df442bc8a7, type: 2}
+  - {fileID: 11400000, guid: 33c2e6451796edb4e87508f5d0d04ce3, type: 2}
+  - {fileID: 11400000, guid: 9a55dc887441190409f74c77454668e8, type: 2}
+  - {fileID: 11400000, guid: db63d803237f7854087a03e673423f6a, type: 2}
+  - {fileID: 11400000, guid: 2e5692c7e27c7c94fb143dc1422d7ebd, type: 2}

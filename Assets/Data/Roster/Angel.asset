@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9efe518fc76a9294faf081c35ddc2dcc, type: 3}
+  m_Name: Angel
+  m_EditorClassIdentifier: FightManiacs.Runtime::FightManiacs.Runtime.FighterDefinitionAsset
+  displayName: Angel
+  styleName: Completo
+  martialArts: MMA
+  description: 'Peleador de artes marciales mixtas: golpea de pie, patea y te lleva
+    al suelo.'
+  stats: {fileID: 11400000, guid: 099e61fa81681c340b1ec82cc6aad6bd, type: 2}
+  clipSet: {fileID: 11400000, guid: fcf1cd98c80093b4bb507b777fde6be3, type: 2}
+  model: {fileID: 2319398356830248408, guid: 36cf3733820d374498b0bc343dfa9002, type: 3}
+  primaryColor: {r: 0.2, g: 0.55, b: 0.85, a: 1}
+  visualScale: 1
+  portrait: {fileID: 21300000, guid: 833eddf18ff200e45a9c6e0dfb0cbba8, type: 3}
+  combatIcon: {fileID: 21300000, guid: 3286cb3a8334919469e4e9771799c419, type: 3}
+  accentColor: {r: 0, g: 0, b: 0, a: 0}
+  usesEnergyMeter: 0
+  vsImage: {fileID: 0}
+  selectionPortrait: {fileID: 21300000, guid: 833eddf18ff200e45a9c6e0dfb0cbba8, type: 3}
+  quote: De pie o en el suelo.
+  fighterId: angel
+  visualReferences: 
+  presentationText: 
+  victory:
+    feminine: 0
+    victoryClip: {fileID: 0}
+    defeatClip: {fileID: 0}
+    celebrationSeconds: 0
+    cameraDistance: 0
+    cameraHeight: 0
+    focusHeight: 0
+    sideOffset: 0
+    yawToCamera: 0
+    secondaryColor: {r: 0, g: 0, b: 0, a: 0}
+    signatureSound: 
+    customFeel: {fileID: 0}
+  shownName: "\xC1ngel"
+  basicMovesOnly: 0

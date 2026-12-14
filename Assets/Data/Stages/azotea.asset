@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 55d85633fea4f1e4c8cf90a3a40964f6, type: 3}
+  m_Name: azotea
+  m_EditorClassIdentifier: FightManiacs.Presentation::FightManiacs.Presentation.StageProfileAsset
+  stageId: azotea
+  displayName: Azotea Nocturna
+  description: Treinta pisos sobre la ciudad, la luna llena y el viento en la cara.
+  ambience: "Noche \xB7 ciudad \xB7 luna"
+  preview: {fileID: 21300000, guid: bf53f4568b2e8ce4eaac8c471ccc843f, type: 3}
+  sceneName: TestArena
+  accent: {r: 1, g: 0.9098039, b: 0.627451, a: 1}
+  style: azotea
+  skyTop: {r: 0.007843138, g: 0.011764706, b: 0.039215688, a: 1}
+  skyHorizon: {r: 0.101960786, g: 0.13333334, b: 0.26666668, a: 1}
+  skyBottom: {r: 0.019607844, g: 0.023529412, b: 0.039215688, a: 1}
+  silhouette: {r: 0.015686275, g: 0.019607844, b: 0.047058824, a: 1}
+  glow: {r: 1, g: 0.9098039, b: 0.627451, a: 1}
+  floor: {r: 0.22745098, g: 0.22745098, b: 0.2509804, a: 1}
+  floorEmission: {r: 0, g: 0, b: 0, a: 1}
+  ring: {r: 0.8784314, g: 0.627451, b: 0.1254902, a: 1}
+  light: {r: 0.6901961, g: 0.7529412, b: 1, a: 1}
+  lightIntensity: 0.85
+  lightAngles: {x: 48, y: 120}
+  ambient: {r: 0.16470589, g: 0.1882353, b: 0.28235295, a: 1}
+  fog: {r: 0.039215688, g: 0.047058824, b: 0.09411765, a: 1}
+  fogDensity: 0.01
+  props: {r: 0.16470589, g: 0.16470589, b: 0.1882353, a: 1}
+  propsEmission: {r: 0, g: 0, b: 0, a: 1}
+  particles: polvo

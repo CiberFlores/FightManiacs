@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9efe518fc76a9294faf081c35ddc2dcc, type: 3}
+  m_Name: Molde
+  m_EditorClassIdentifier: FightManiacs.Runtime::FightManiacs.Runtime.FighterDefinitionAsset
+  displayName: Molde
+  styleName: Equilibrado
+  martialArts: Kickboxing
+  description: "Definici\xF3n de pruebas: datos de combate de referencia del plantel
+    anterior. No es un personaje del juego."
+  stats: {fileID: 11400000, guid: b2d46f60bed27b64aa52d1c51f010b09, type: 2}
+  clipSet: {fileID: 11400000, guid: 8e3802290613aad479d2dfa657f0fabc, type: 2}
+  model: {fileID: 0}
+  primaryColor: {r: 0.85, g: 0.86, b: 0.92, a: 1}
+  visualScale: 1
+  portrait: {fileID: 0}
+  combatIcon: {fileID: 0}
+  accentColor: {r: 0, g: 0, b: 0, a: 0}
+  usesEnergyMeter: 0
+  vsImage: {fileID: 0}
+  selectionPortrait: {fileID: 0}
+  quote: 
+  fighterId: molde
+  visualReferences: 
+  presentationText: 
+  victory:
+    feminine: 0
+    victoryClip: {fileID: 0}
+    defeatClip: {fileID: 0}
+    celebrationSeconds: 0
+    cameraDistance: 0
+    cameraHeight: 0
+    focusHeight: 0
+    sideOffset: 0
+    yawToCamera: 0
+    secondaryColor: {r: 0, g: 0, b: 0, a: 0}
+    signatureSound: 
+    customFeel: {fileID: 0}
+  shownName: 
+  basicMovesOnly: 0

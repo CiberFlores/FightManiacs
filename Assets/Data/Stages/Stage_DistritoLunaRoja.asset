@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 55d85633fea4f1e4c8cf90a3a40964f6, type: 3}
+  m_Name: Stage_DistritoLunaRoja
+  m_EditorClassIdentifier: FightManiacs.Presentation::FightManiacs.Presentation.StageProfileAsset
+  stageId: distritolunaroja
+  displayName: DISTRITO DE LA LUNA ROJA
+  description: "Plataforma en alto entre dos edificios en ruinas: la m\xE1scara y
+    el drag\xF3n vigilan la pelea bajo una luna roja."
+  ambience: "Noche \xB7 luna roja \xB7 ne\xF3n cian y magenta \xB7 bidones en llamas
+    \xB7 hormig\xF3n mojado"
+  preview: {fileID: 21300000, guid: f477169e0a232f94fb2eba0aaf847100, type: 3}
+  sceneName: TestArena
+  accent: {r: 0.95, g: 0.14, b: 0.12, a: 1}
+  style: azotea
+  skyTop: {r: 0.03, g: 0.012, b: 0.05, a: 1}
+  skyHorizon: {r: 0.2, g: 0.04, b: 0.13, a: 1}
+  skyBottom: {r: 0.06, g: 0.015, b: 0.04, a: 1}
+  silhouette: {r: 0.04, g: 0.02, b: 0.05, a: 1}
+  glow: {r: 1, g: 0.16, b: 0.1, a: 1}
+  floor: {r: 0.28, g: 0.26, b: 0.3, a: 1}
+  floorEmission: {r: 0, g: 0, b: 0, a: 1}
+  ring: {r: 0.9, g: 0.62, b: 0.12, a: 1}
+  light: {r: 1, g: 0.55, b: 0.5, a: 1}
+  lightIntensity: 0.8
+  lightAngles: {x: 38, y: 180}
+  ambient: {r: 0.24, g: 0.18, b: 0.26, a: 1}
+  fog: {r: 0.07, g: 0.02, b: 0.06, a: 1}
+  fogDensity: 0
+  props: {r: 0.2, g: 0.18, b: 0.2, a: 1}
+  propsEmission: {r: 0, g: 0, b: 0, a: 1}
+  particles: ninguna

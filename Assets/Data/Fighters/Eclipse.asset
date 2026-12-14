@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 872a0405ea263ca45be7f7fc72d3a371, type: 3}
+  m_Name: Eclipse
+  m_EditorClassIdentifier: FightManiacs.Runtime::FightManiacs.Runtime.FighterStatsAsset
+  walkForwardSpeed: 36
+  walkBackSpeed: 28
+  sidestepSpeed: 24
+  radius: 300
+  headY: 1600
+  headRadius: 130
+  torsoY: 1150
+  torsoRadius: 220
+  legsY: 500
+  legsRadius: 200
+  button1Move: {fileID: 11400000, guid: c53921df631726b45b7ddff8c5a2d4ce, type: 2}
+  button2Move: {fileID: 11400000, guid: f4df096c7b8c7114da94a2deeebbd24a, type: 2}
+  button3Move: {fileID: 11400000, guid: f425a25994675554c9316138f22bc8d6, type: 2}
+  button4Move: {fileID: 11400000, guid: 24eadccd066e8e746879ff38e739431b, type: 2}
+  special1Move: {fileID: 0}
+  special2Move: {fileID: 0}
+  special3Move: {fileID: 0}
+  variantMoves: []

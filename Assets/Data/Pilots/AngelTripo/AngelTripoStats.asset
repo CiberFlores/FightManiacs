@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 872a0405ea263ca45be7f7fc72d3a371, type: 3}
+  m_Name: AngelTripoStats
+  m_EditorClassIdentifier: FightManiacs.Runtime::FightManiacs.Runtime.FighterStatsAsset
+  walkForwardSpeed: 36
+  walkBackSpeed: 28
+  sidestepSpeed: 24
+  radius: 300
+  headY: 1600
+  headRadius: 130
+  torsoY: 1150
+  torsoRadius: 220
+  legsY: 500
+  legsRadius: 200
+  button1Move: {fileID: 11400000, guid: 492e619d60c0126459669a497b9c76f2, type: 2}
+  button2Move: {fileID: 11400000, guid: 234d8255f4d277f43847744a99495403, type: 2}
+  button3Move: {fileID: 11400000, guid: 1902dae1b060c98499e2ba99cd63acfc, type: 2}
+  button4Move: {fileID: 11400000, guid: 2253e8daae8b81b4a8667b20313e6e32, type: 2}
+  special1Move: {fileID: 11400000, guid: 6367e8a4dc4f6794d9354fa2b2479202, type: 2}
+  special2Move: {fileID: 11400000, guid: 33e60be768221ad4492d59d4588bfdf7, type: 2}
+  special3Move: {fileID: 0}
+  variantMoves:
+  - {fileID: 11400000, guid: 1839cfa802f31eb48b17f1ce5d8fba1f, type: 2}
+  - {fileID: 11400000, guid: 82e4aa2981fdc69459ebe03fdab27735, type: 2}
+  - {fileID: 11400000, guid: 53f75c7bf5b2ce144a1834b80dcaeb2f, type: 2}
+  - {fileID: 11400000, guid: 5f5481ed317b56e499488997a58238b4, type: 2}
+  - {fileID: 11400000, guid: e63293b5fc287ea4ba0780d8a66fbd83, type: 2}
+  - {fileID: 11400000, guid: 34b12196ec115d54bab93a98af4e68bc, type: 2}
+  - {fileID: 11400000, guid: 6dbc6512c93385045af84208b0f757a9, type: 2}
+  - {fileID: 11400000, guid: da91d6c4fc2f3d344905c4f1d04b5d4b, type: 2}
+  - {fileID: 11400000, guid: 7e7d0545e3fb3e245b662503c8ce4e05, type: 2}
+  - {fileID: 11400000, guid: 7d615a2e6241ef04bb9875843183840e, type: 2}

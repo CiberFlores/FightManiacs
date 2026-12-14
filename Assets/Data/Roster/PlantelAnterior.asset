@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3133dda5844f18e49a08a8eefdc04ee5, type: 3}
+  m_Name: PlantelAnterior
+  m_EditorClassIdentifier: FightManiacs.Runtime::FightManiacs.Runtime.RosterAsset
+  fighters:
+  - {fileID: 11400000, guid: 5a91836329d16ca42b4eefab8c8c599e, type: 2}
+  - {fileID: 11400000, guid: b57cf339a76189d4fa8e162ace4df007, type: 2}
+  - {fileID: 11400000, guid: 0f87024b1eac1e0478c7d38e2843c361, type: 2}
+  - {fileID: 11400000, guid: 3cde61152e09bb640b0d0631096327aa, type: 2}
+  - {fileID: 11400000, guid: 8105cf6cd2011af468faa83ba40dabf5, type: 2}
+  - {fileID: 11400000, guid: 174eb3815928b9d41887e500af9e50bf, type: 2}
+  - {fileID: 11400000, guid: 10793fcf48bb7c541b99b09a64a6dffb, type: 2}
+  - {fileID: 11400000, guid: 09caf5a3685ea654192827fee722af44, type: 2}
+  - {fileID: 11400000, guid: 898228b8998974c42a0706fe9128197a, type: 2}
+  - {fileID: 11400000, guid: abf9e7f5bb717ec4aae6bd692cea9156, type: 2}
+  selectTaunt: {fileID: -623603649343465320, guid: 19630bb5183d78646bba64d244cfc69c, type: 3}
+  randomPortrait: {fileID: 0}

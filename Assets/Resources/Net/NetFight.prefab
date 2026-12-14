@@ -1,0 +1,121 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1994173450842629528
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3997658231644027170}
+  - component: {fileID: 5768473376493065669}
+  - component: {fileID: 5004832529017608910}
+  - component: {fileID: 8987768130815767022}
+  m_Layer: 0
+  m_Name: NetFight
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3997658231644027170
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1994173450842629528}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &5768473376493065669
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1994173450842629528}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1552182283, guid: e725a070cec140c4caffb81624c8c787, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Fusion.Runtime.dll::Fusion.NetworkObject
+  SortKey: 2578954112
+  SendPriority: 1
+  EnableInterpolation: 1
+  Flags: 262146
+  NestedObjects: []
+  NetworkedBehaviours:
+  - {fileID: 5004832529017608910}
+  - {fileID: 8987768130815767022}
+  ForceRemoteRenderTimeframe: 0
+--- !u!114 &5004832529017608910
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1994173450842629528}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7be8edcf933b30541bd2657fd2ebf487, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: FightManiacs.Net::FightManiacs.Net.NetFight
+  _Words: 
+  _Started:
+    RawValue: 0
+  _LastP1: 0
+  _LastP2: 0
+  _Seq: 0
+  _Stopped:
+    RawValue: 0
+--- !u!114 &8987768130815767022
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1994173450842629528}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 223bc29749fc5e9439ab1cdb96544797, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: FightManiacs.Net::FightManiacs.Net.NetRoom
+  _Phase: 0
+  _P1Cursor: 0
+  _P2Cursor: 0
+  _P1Locked:
+    RawValue: 0
+  _P2Locked:
+    RawValue: 0
+  _P1Ready:
+    RawValue: 0
+  _P2Ready:
+    RawValue: 0
+  _Stage: 0
+  _StageSlot: 0
+  _Music: 0
+  _StageScreen:
+    RawValue: 0
+  _P1Loaded: 0
+  _P2Loaded: 0
+  _P1Rematch: 0
+  _P2Rematch: 0
+  _MatchSeq: 0
+  _FightSeq: 0
+  _Seed: 0
+  _DamageSystem: 0
+  _P1Name:
+    _length: 0
+    _data:
+      Data: 0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+  _P2Name:
+    _length: 0
+    _data:
+      Data: 0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000

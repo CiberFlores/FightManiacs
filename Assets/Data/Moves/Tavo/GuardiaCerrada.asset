@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9542cb50ff00ae247bce2390d1c2dec7, type: 3}
+  m_Name: GuardiaCerrada
+  m_EditorClassIdentifier: FightManiacs.Runtime::FightManiacs.Runtime.MoveDataAsset
+  id: 720
+  height: 1
+  startup: 3
+  active: 14
+  recovery: 20
+  hitboxForward: 600
+  hitboxY: 1200
+  hitboxRadius: 160
+  damage: 0
+  hitStun: 32
+  blockStun: 0
+  motion: 0
+  triggerSlot: 1
+  launchSpeed: 0
+  pushSpeed: 0
+  direction: 2
+  cancelOnly: 0
+  reaction: 0
+  backdashOnly: 0
+  buttonMask: 0
+  parryHeights: 3
+  throwEscape: 0
+  requiresFury: 0
+  armorFrames: 0
+  cancelInto: 0
+  cancelStart: 0
+  cancelOnBlock: 0

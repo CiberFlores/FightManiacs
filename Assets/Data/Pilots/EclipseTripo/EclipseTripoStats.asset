@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 872a0405ea263ca45be7f7fc72d3a371, type: 3}
+  m_Name: EclipseTripoStats
+  m_EditorClassIdentifier: FightManiacs.Runtime::FightManiacs.Runtime.FighterStatsAsset
+  walkForwardSpeed: 36
+  walkBackSpeed: 28
+  sidestepSpeed: 24
+  radius: 300
+  headY: 1600
+  headRadius: 130
+  torsoY: 1150
+  torsoRadius: 220
+  legsY: 500
+  legsRadius: 200
+  button1Move: {fileID: 11400000, guid: a5809767ca7bb7c45bec81d6e6758b69, type: 2}
+  button2Move: {fileID: 11400000, guid: 6db94c42f2033ba4eaefe726671b67c5, type: 2}
+  button3Move: {fileID: 11400000, guid: 310469d2f5aa365498a8f4024bbe7944, type: 2}
+  button4Move: {fileID: 11400000, guid: f3fbe2ba98c76b045bb5d9bfa849675d, type: 2}
+  special1Move: {fileID: 11400000, guid: bf5b6d22d62800c4f851e0be2f9d9a74, type: 2}
+  special2Move: {fileID: 11400000, guid: 7e403ea314eee9343aefceed3c9c5f72, type: 2}
+  special3Move: {fileID: 0}
+  variantMoves:
+  - {fileID: 11400000, guid: fccb757df9519d449ad9a30bc11377c3, type: 2}
+  - {fileID: 11400000, guid: 38023ef639906e040bbd4ce70d210f1f, type: 2}
+  - {fileID: 11400000, guid: 4789fe7fd7c2b9647b97c1de735d97f2, type: 2}
+  - {fileID: 11400000, guid: 63cc09f2013d8f64b8d5c0d3eafb140d, type: 2}
+  - {fileID: 11400000, guid: c45c7c423f45a2b4db86d5c5dc8c17cd, type: 2}
+  - {fileID: 11400000, guid: eeebbe79ec1e8d549bd9139d00bdcb15, type: 2}

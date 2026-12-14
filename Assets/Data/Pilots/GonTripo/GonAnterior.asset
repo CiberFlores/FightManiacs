@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9efe518fc76a9294faf081c35ddc2dcc, type: 3}
+  m_Name: GonAnterior
+  m_EditorClassIdentifier: FightManiacs.Runtime::FightManiacs.Runtime.FighterDefinitionAsset
+  displayName: Nadia
+  styleName: "B\xE1sico"
+  martialArts: Dinosaurio
+  description: "Dinosaurio pendenciero con chaleco de cuero y crestas de hueso. Pelea
+    con golpes b\xE1sicos: sus t\xE9cnicas propias est\xE1n en dise\xF1o."
+  stats: {fileID: 11400000, guid: 4956246778fe7c9469f52058e6680ecd, type: 2}
+  clipSet: {fileID: 11400000, guid: 8e3802290613aad479d2dfa657f0fabc, type: 2}
+  model: {fileID: 1134947310835020058, guid: a8d2d55b4c4a783439e65186963c470b, type: 3}
+  primaryColor: {r: 0.55, g: 0.95, b: 0.95, a: 1}
+  visualScale: 1
+  portrait: {fileID: 21300000, guid: e27003a43892d8a448d27f6a27a55235, type: 3}
+  accentColor: {r: 0, g: 0, b: 0, a: 0}
+  usesEnergyMeter: 0
+  vsImage: {fileID: 0}
+  selectionPortrait: {fileID: 21300000, guid: e27003a43892d8a448d27f6a27a55235, type: 3}
+  quote: 
+  fighterId: nadia
+  visualReferences: 
+  presentationText: "T\xE9cnicas en dise\xF1o: de momento solo golpes b\xE1sicos."
+  victory:
+    feminine: 0
+    victoryClip: {fileID: 0}
+    defeatClip: {fileID: 0}
+    celebrationSeconds: 0
+    cameraDistance: 0
+    cameraHeight: 0
+    focusHeight: 0
+    sideOffset: 0
+    yawToCamera: 0
+    secondaryColor: {r: 0, g: 0, b: 0, a: 0}
+    signatureSound: 
+    customFeel: {fileID: 0}
+  shownName: Gonn
+  basicMovesOnly: 1

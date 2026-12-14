@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 872a0405ea263ca45be7f7fc72d3a371, type: 3}
+  m_Name: LibraryFighter
+  m_EditorClassIdentifier: FightManiacs.Runtime::FightManiacs.Runtime.FighterStatsAsset
+  walkForwardSpeed: 36
+  walkBackSpeed: 28
+  sidestepSpeed: 24
+  radius: 300
+  headY: 1600
+  headRadius: 130
+  torsoY: 1150
+  torsoRadius: 220
+  legsY: 500
+  legsRadius: 200
+  button1Move: {fileID: 11400000, guid: f0b6ab1fb2939af4893a771d52a13a33, type: 2}
+  button2Move: {fileID: 11400000, guid: 55de50acf07f30a4995de3c0fe90a0e5, type: 2}
+  button3Move: {fileID: 11400000, guid: bc857c15fc8bba642be0212829fe61e2, type: 2}
+  button4Move: {fileID: 11400000, guid: c7352f0099c67a74e91ffa02328e1073, type: 2}
+  special1Move: {fileID: 11400000, guid: 1c4fd8b217c281f4c8d9d28df72902d5, type: 2}
+  special2Move: {fileID: 11400000, guid: 08ba7e23f1823c947a5fdbc8e6580e24, type: 2}
+  special3Move: {fileID: 0}
+  variantMoves:
+  - {fileID: 11400000, guid: c1f917eda9ca1e5439a8f5990e226640, type: 2}
+  - {fileID: 11400000, guid: 5949c127843aed443a6615be941a24d3, type: 2}
+  - {fileID: 11400000, guid: f365d29961e832c449cb44c1441374b2, type: 2}
+  - {fileID: 11400000, guid: 481563600073e4147a5d2239ecf56338, type: 2}
+  - {fileID: 11400000, guid: 7eb7baa306bea1e4abcf94d6af1528da, type: 2}
+  - {fileID: 11400000, guid: 8f1a33f84c704364ba21ce00d7df53e7, type: 2}
+  - {fileID: 11400000, guid: b0f47a11b7628dd40bc014f17cdb15b7, type: 2}
+  - {fileID: 11400000, guid: a45c0b2b526cf5643840c326386049f4, type: 2}
+  - {fileID: 11400000, guid: 03c85411a422be541a081fe40ad6ba1b, type: 2}
+  - {fileID: 11400000, guid: 463bfc2ca6f02e24e9b0e2b12d6fd9f7, type: 2}
+  - {fileID: 11400000, guid: c77cd531c60942844bcef35d1792c209, type: 2}
+  - {fileID: 11400000, guid: 5dc13400ec047b941b478fe7c7b90a3f, type: 2}
+  - {fileID: 11400000, guid: 100154957866edd4dbd2ce5a1c57b890, type: 2}
+  - {fileID: 11400000, guid: 27f40d28e3b0db641b82c2e8d134e3c1, type: 2}
+  - {fileID: 11400000, guid: 2229b065ed97658499ddd8b7cc569283, type: 2}
+  - {fileID: 11400000, guid: 7d615a2e6241ef04bb9875843183840e, type: 2}

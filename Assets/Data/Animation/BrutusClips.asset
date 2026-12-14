@@ -1,0 +1,111 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1f9a4e6960ebedd438629fd805d61a61, type: 3}
+  m_Name: BrutusClips
+  m_EditorClassIdentifier: FightManiacs.Runtime::FightManiacs.Runtime.FighterClipSetAsset
+  idle: {fileID: -623603649343465320, guid: 0cfb904c0d1002343a26ca039e3f3a99, type: 3}
+  walkBack: {fileID: -623603649343465320, guid: ef8780e6c9d849544b0f7cf8275ae469, type: 3}
+  strafe: {fileID: -623603649343465320, guid: e841bb102c6ff594190166003bf595de, type: 3}
+  block: {fileID: -623603649343465320, guid: 6eed98c5b01ff3d479da1953dad4b42b, type: 3}
+  hitReaction: {fileID: -623603649343465320, guid: 30da29e52847231469831b3649357c7d, type: 3}
+  knockout: {fileID: -623603649343465320, guid: 3a55a732bfa271c4c93595b0f422a911, type: 3}
+  hitHead: {fileID: -623603649343465320, guid: d79a9866face8e340ac4e11c3c1e8303, type: 3}
+  hitTorso: {fileID: -623603649343465320, guid: 8b1322ebbca893046818488ebb23bb6d, type: 3}
+  hitLegs: {fileID: -623603649343465320, guid: 5472680eff7d7854799b5c89b240921c, type: 3}
+  guardBreak: {fileID: -623603649343465320, guid: e0d6401b8fc827a42b6591946bf44d66, type: 3}
+  furyRoar: {fileID: -623603649343465320, guid: 7f7304cf786a2da4e95128bf7dc44cb8, type: 3}
+  crouchGuard: {fileID: -623603649343465320, guid: 7b1c230ffaa0d174495226d5b927a7fb, type: 3}
+  knockdownRecover: {fileID: -623603649343465320, guid: c3000fb7ef71fd84aa23524d9a1e2d02, type: 3}
+  walkForward: {fileID: -623603649343465320, guid: 63844833bb33f4446839a03cafd88ce1, type: 3}
+  walkForwardRate: 1.0147058
+  walkBackRate: 0.9074605
+  selectIntro: {fileID: -623603649343465320, guid: 0cd5252251e573d4abf0f41563a4ae2f, type: 3}
+  backdash: {fileID: -203655887218126122, guid: 8cc8219888a2f5445960165ae32a533c, type: 3}
+  run: {fileID: -623603649343465320, guid: 53c1974c2d71d8b40bc09969e631d901, type: 3}
+  hitHeadVariants:
+  - {fileID: -623603649343465320, guid: fa5b4222a06556343b9ef91b2c54e080, type: 3}
+  - {fileID: -623603649343465320, guid: 4348791b177336747942cde031c70351, type: 3}
+  - {fileID: -623603649343465320, guid: 91396b51892a63a48b58571ca8454f61, type: 3}
+  runRate: 0
+  hitTorsoAlt: {fileID: -623603649343465320, guid: 822d34f3e425f9943bd2ba15d96cf25c, type: 3}
+  getUp: {fileID: -623603649343465320, guid: e129804ce0a2fd34cb8b82a54ccb0873, type: 3}
+  sidestepLeft: {fileID: -623603649343465320, guid: 1d699810f57adb74292babe614773fee, type: 3}
+  sidestepRight: {fileID: -623603649343465320, guid: 4c212ad94cfe51a44abe3186d9159a85, type: 3}
+  hitHeadAlt: {fileID: -623603649343465320, guid: 44fa6ceec3ccbea4ebc09dc4d197bf9e, type: 3}
+  victory: {fileID: -623603649343465320, guid: 777d9fab61314a8459a02e0208dacf1e, type: 3}
+  defeat: {fileID: -623603649343465320, guid: 888dca5c172fe244fba5d188e333dcef, type: 3}
+  entranceWalkSpeed: 1.46
+  entranceWalk: {fileID: -623603649343465320, guid: 634e750c878b78d4fb11ad07b41d674f, type: 3}
+  entranceRitual: {fileID: -623603649343465320, guid: 408aa038b519e5243b36f7e3991c6893, type: 3}
+  entrancePose: {fileID: -623603649343465320, guid: b450c355da71b504e842503ad42dd12c, type: 3}
+  moves:
+  - moveId: 522
+    clip: {fileID: -623603649343465320, guid: 790098253df835842895f1ad827f03df, type: 3}
+    timeScale: 1
+  - moveId: 525
+    clip: {fileID: -623603649343465320, guid: 205c3293ce665d5408260f7c1e725d07, type: 3}
+    timeScale: 1
+  - moveId: 526
+    clip: {fileID: -623603649343465320, guid: a7320b6fa99999e4f8d3732f4f07772e, type: 3}
+    timeScale: 1
+  - moveId: 527
+    clip: {fileID: -623603649343465320, guid: b1aa1caa9c47b1b4c85456176fca3dbb, type: 3}
+    timeScale: 1
+  - moveId: 529
+    clip: {fileID: -623603649343465320, guid: 222d946b8b5622342bc2dd6735940f24, type: 3}
+    timeScale: 1
+  - moveId: 621
+    clip: {fileID: -623603649343465320, guid: 706198e558dc7d245b613fcd5754bf27, type: 3}
+    timeScale: 1
+  - moveId: 622
+    clip: {fileID: -623603649343465320, guid: a45a5bc676d7b42499f583d8ccb62b7b, type: 3}
+    timeScale: 1
+  - moveId: 201
+    clip: {fileID: -623603649343465320, guid: 8d388c591ad0a7b41ab90b89651ff034, type: 3}
+    timeScale: 0.83
+  - moveId: 202
+    clip: {fileID: -623603649343465320, guid: d79a9866face8e340ac4e11c3c1e8303, type: 3}
+    timeScale: 0.62
+  - moveId: 203
+    clip: {fileID: -623603649343465320, guid: 790098253df835842895f1ad827f03df, type: 3}
+    timeScale: 1.06
+  - moveId: 204
+    clip: {fileID: -623603649343465320, guid: 3cf58c9b3dce7e54a8e3b4b1284db63b, type: 3}
+    timeScale: 1
+  - moveId: 205
+    clip: {fileID: -1609281748187839663, guid: f33ba414b426cd743a26ba321cf65620, type: 3}
+    timeScale: 1.25
+  - moveId: 206
+    clip: {fileID: -623603649343465320, guid: 14aff30e41b83b94491707889f93706c, type: 3}
+    timeScale: 1
+  - moveId: 521
+    clip: {fileID: -1609281748187839663, guid: 5ce6a4e694c74164caebed461e901a14, type: 3}
+    timeScale: 0.91
+  - moveId: 523
+    clip: {fileID: -1609281748187839663, guid: 5f2d8a5f6f289a342b7835ae826f2873, type: 3}
+    timeScale: 0.77
+  - moveId: 524
+    clip: {fileID: -1609281748187839663, guid: 58a6de4879f954049b8117cbf6d69d7f, type: 3}
+    timeScale: 0.93
+  - moveId: 528
+    clip: {fileID: -1609281748187839663, guid: f33ba414b426cd743a26ba321cf65620, type: 3}
+    timeScale: 1.25
+  - moveId: 821
+    clip: {fileID: -623603649343465320, guid: d37b58f217237d14fb3ca058248a7134, type: 3}
+    timeScale: 1
+  - moveId: 822
+    clip: {fileID: -623603649343465320, guid: 3822bc01764ad044d9f24eba6a008ea8, type: 3}
+    timeScale: 1
+  victimMoves: []
+  victoryAlts:
+  - {fileID: -623603649343465320, guid: bfd707a834f1b8a4498f66b57d8e2ef8, type: 3}
+  koFloor: {fileID: -623603649343465320, guid: 3982689d7dcf6a14ead22140242be0fe, type: 3}

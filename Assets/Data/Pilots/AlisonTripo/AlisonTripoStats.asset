@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 872a0405ea263ca45be7f7fc72d3a371, type: 3}
+  m_Name: AlisonTripoStats
+  m_EditorClassIdentifier: FightManiacs.Runtime::FightManiacs.Runtime.FighterStatsAsset
+  walkForwardSpeed: 36
+  walkBackSpeed: 28
+  sidestepSpeed: 24
+  radius: 300
+  headY: 1600
+  headRadius: 130
+  torsoY: 1150
+  torsoRadius: 220
+  legsY: 500
+  legsRadius: 200
+  button1Move: {fileID: 11400000, guid: f5126c8f5c378574eb0df052608e57b9, type: 2}
+  button2Move: {fileID: 11400000, guid: dabacdb656741e34f84fff2f2848d0a6, type: 2}
+  button3Move: {fileID: 11400000, guid: 9dc50f97355ee174aae3659a0072a2a2, type: 2}
+  button4Move: {fileID: 11400000, guid: 4c3074972a3f041428328556843bb9bc, type: 2}
+  special1Move: {fileID: 11400000, guid: 2749e59a110cc5c4e825cb6ec7ee5e15, type: 2}
+  special2Move: {fileID: 11400000, guid: e369fe109cd39fe46bb0aebb2939b685, type: 2}
+  special3Move: {fileID: 0}
+  variantMoves:
+  - {fileID: 11400000, guid: 8d9c87be40d7ccd45b11f91a6f14db4f, type: 2}
+  - {fileID: 11400000, guid: e06010903b2eaff4d845d739b7cc86d5, type: 2}
+  - {fileID: 11400000, guid: f2e856cd7b45cbf419cbcfe9acdb44fb, type: 2}
+  - {fileID: 11400000, guid: 4a7c09c7511655841a538f3c3691ff77, type: 2}
+  - {fileID: 11400000, guid: f5e4a0d6ef7d6c94d9949a7595821a0a, type: 2}
+  - {fileID: 11400000, guid: c8c84ef447be5074796ef81e80e6e6fa, type: 2}
+  - {fileID: 11400000, guid: c8e1e1067b481d44f99996a7cccad44e, type: 2}
+  - {fileID: 11400000, guid: 46b235bbedf69b64289e927dd731c3d2, type: 2}
+  - {fileID: 11400000, guid: 0f9626251993df54698897394e6c1049, type: 2}
+  - {fileID: 11400000, guid: 11289776ea01b244f8313a1faf01b8e6, type: 2}

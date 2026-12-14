@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 872a0405ea263ca45be7f7fc72d3a371, type: 3}
+  m_Name: Nadia
+  m_EditorClassIdentifier: FightManiacs.Runtime::FightManiacs.Runtime.FighterStatsAsset
+  walkForwardSpeed: 37
+  walkBackSpeed: 30
+  sidestepSpeed: 26
+  radius: 285
+  headY: 1600
+  headRadius: 130
+  torsoY: 1150
+  torsoRadius: 220
+  legsY: 500
+  legsRadius: 200
+  button1Move: {fileID: 11400000, guid: d906640ed442ffd4d8f6a1f4d74e036f, type: 2}
+  button2Move: {fileID: 11400000, guid: a2ff38ee04ca8044a9b6d940ba2d7b79, type: 2}
+  button3Move: {fileID: 11400000, guid: acd428ecb45991f4eac6e9c88f8cc6d8, type: 2}
+  button4Move: {fileID: 11400000, guid: 9d8c1ba369b102e4e8c77e97186f7a36, type: 2}
+  special1Move: {fileID: 11400000, guid: c6821b80cda03d04f92b7ce31da40022, type: 2}
+  special2Move: {fileID: 11400000, guid: 1e3fae08e7b5c754fb018464c4c1459c, type: 2}
+  special3Move: {fileID: 11400000, guid: 496881fa0c792fe44a3b111ac5cf85e4, type: 2}
+  variantMoves:
+  - {fileID: 11400000, guid: f243aa7bb14ca9d48b58f222991e5b65, type: 2}
+  - {fileID: 11400000, guid: 713cea024241f214f8cf8bd951fbb1a7, type: 2}
+  - {fileID: 11400000, guid: 7b98f8cd2f36da24db7a3eb6b397630d, type: 2}
+  - {fileID: 11400000, guid: f5f2b87f20ed3fe4fa9e797ca1efdcec, type: 2}
+  - {fileID: 11400000, guid: 3c36bf5608fbda4479d683674c592cd3, type: 2}
+  - {fileID: 11400000, guid: 830dbcec118e4054d93757d45ccb7f2f, type: 2}
+  - {fileID: 11400000, guid: 143c09b30f370b641ac45902aded11d0, type: 2}
+  - {fileID: 11400000, guid: 0ba03fbbf73e4d449bab301cb0a859b6, type: 2}
+  - {fileID: 11400000, guid: 9f2ab09822b31a14fb3ddf9d5121251a, type: 2}
+  - {fileID: 11400000, guid: 476db55c7505566479d45547366d417d, type: 2}

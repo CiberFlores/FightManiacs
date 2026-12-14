@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9efe518fc76a9294faf081c35ddc2dcc, type: 3}
+  m_Name: TavoAnterior
+  m_EditorClassIdentifier: FightManiacs.Runtime::FightManiacs.Runtime.FighterDefinitionAsset
+  displayName: Tavo
+  styleName: "Sumisi\xF3n"
+  martialArts: "Jiu-jitsu brasile\xF1o"
+  description: 'Especialista en el suelo: derriba, controla y castiga. Sus agarres
+    salen desde cerca y su raspado tumba al rival que se descuida.'
+  stats: {fileID: 11400000, guid: 059a1a9a814c6324fbaf46214b27f201, type: 2}
+  clipSet: {fileID: 11400000, guid: 8a86ae0b3e0842343a86dfa7c06c0ab4, type: 2}
+  model: {fileID: 8800230174713662336, guid: 3e07cb0be9684c54e98de5d44e140521, type: 3}
+  primaryColor: {r: 0.3, g: 0.8, b: 0.35, a: 1}
+  visualScale: 1
+  portrait: {fileID: 21300000, guid: 7eba0e480c6b9cf409c8b4591a410531, type: 3}
+  accentColor: {r: 0, g: 0, b: 0, a: 0}
+  usesEnergyMeter: 0
+  vsImage: {fileID: 0}
+  selectionPortrait: {fileID: 21300000, guid: 7eba0e480c6b9cf409c8b4591a410531, type: 3}
+  quote: 
+  fighterId: tavo
+  visualReferences: 
+  presentationText: 
+  victory:
+    feminine: 0
+    victoryClip: {fileID: 0}
+    defeatClip: {fileID: 0}
+    celebrationSeconds: 0
+    cameraDistance: 0
+    cameraHeight: 0
+    focusHeight: 0
+    sideOffset: 0
+    yawToCamera: 0
+    secondaryColor: {r: 0, g: 0, b: 0, a: 0}
+    signatureSound: 
+    customFeel: {fileID: 0}
+  shownName: Tavo
+  basicMovesOnly: 0

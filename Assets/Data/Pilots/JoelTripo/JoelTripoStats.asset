@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 872a0405ea263ca45be7f7fc72d3a371, type: 3}
+  m_Name: JoelTripoStats
+  m_EditorClassIdentifier: FightManiacs.Runtime::FightManiacs.Runtime.FighterStatsAsset
+  walkForwardSpeed: 36
+  walkBackSpeed: 28
+  sidestepSpeed: 24
+  radius: 300
+  headY: 1600
+  headRadius: 130
+  torsoY: 1150
+  torsoRadius: 220
+  legsY: 500
+  legsRadius: 200
+  button1Move: {fileID: 11400000, guid: 4db94788bc40aea4bbcc094a196ae7ab, type: 2}
+  button2Move: {fileID: 11400000, guid: acc9b136365c9b343ad9692e8b57d96d, type: 2}
+  button3Move: {fileID: 11400000, guid: 22b57ca582adf7e448d5da432e376f59, type: 2}
+  button4Move: {fileID: 11400000, guid: 39b34262975d79d4bab5b52a61c74693, type: 2}
+  special1Move: {fileID: 11400000, guid: 59a916f9e92e4124e96e49fef37e9454, type: 2}
+  special2Move: {fileID: 11400000, guid: cafff0481cbe9bd4c882013de7383772, type: 2}
+  special3Move: {fileID: 0}
+  variantMoves:
+  - {fileID: 11400000, guid: f16197e5f7bad56498c330cc1e176d2d, type: 2}
+  - {fileID: 11400000, guid: 79a53cde4f41aa54bb32c351a0ec8252, type: 2}
+  - {fileID: 11400000, guid: 1348dc78cac38234fb40c0cb21035b98, type: 2}
+  - {fileID: 11400000, guid: d5226f684e6f6fc41badebf99faa8ed5, type: 2}
+  - {fileID: 11400000, guid: ba025140308b68a469dfe055c0778670, type: 2}
+  - {fileID: 11400000, guid: b3ad63dd47510db4c9cdcd144c21645d, type: 2}
+  - {fileID: 11400000, guid: 8a3524d8a15b70e43ab89d76abf07a90, type: 2}
+  - {fileID: 11400000, guid: 7d615a2e6241ef04bb9875843183840e, type: 2}

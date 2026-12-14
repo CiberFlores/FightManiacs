@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 70fb88648e61bef4d881e8b52a42629c, type: 3}
+  m_Name: StageCatalog
+  m_EditorClassIdentifier: FightManiacs.Presentation::FightManiacs.Presentation.StageCatalogAsset
+  stages:
+  - {fileID: 11400000, guid: 722f4554da5007d4b8b653fc7726a6fa, type: 2}
+  - {fileID: 11400000, guid: 46bd78c25aa8d0e4ab663bbfb61f6f0d, type: 2}
+  - {fileID: 11400000, guid: 7cbe48984c92a084e948cf948179116e, type: 2}
+  - {fileID: 11400000, guid: f889fde798ccbd8468c5036fb4574e4a, type: 2}

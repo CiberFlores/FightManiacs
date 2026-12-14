@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 872a0405ea263ca45be7f7fc72d3a371, type: 3}
+  m_Name: TavoTripoStats
+  m_EditorClassIdentifier: FightManiacs.Runtime::FightManiacs.Runtime.FighterStatsAsset
+  walkForwardSpeed: 34
+  walkBackSpeed: 28
+  sidestepSpeed: 24
+  radius: 300
+  headY: 1600
+  headRadius: 130
+  torsoY: 1150
+  torsoRadius: 220
+  legsY: 500
+  legsRadius: 200
+  button1Move: {fileID: 11400000, guid: bf4e484eb23d8eb409d5c202aad1e6f6, type: 2}
+  button2Move: {fileID: 11400000, guid: 7a04a3bb417c978468095646655ffed7, type: 2}
+  button3Move: {fileID: 11400000, guid: bc50ceb1d7ca0ad46a667ee22f44fa22, type: 2}
+  button4Move: {fileID: 11400000, guid: 98fb5a65386e2af46bba48a5a31b3738, type: 2}
+  special1Move: {fileID: 11400000, guid: 973ab4c79a17da845accead956cae60f, type: 2}
+  special2Move: {fileID: 11400000, guid: 22dfdb393a322854d8cbcf6ed632c3c2, type: 2}
+  special3Move: {fileID: 0}
+  variantMoves:
+  - {fileID: 11400000, guid: 9fc0c79318ed4df4d9e1a044b83ca894, type: 2}
+  - {fileID: 11400000, guid: f8813db506aaf6a4d88f244d12a5427e, type: 2}
+  - {fileID: 11400000, guid: ca150ae2c9d414a45be768de18d10832, type: 2}
+  - {fileID: 11400000, guid: 2fd78c86e1911544e9e529e219339043, type: 2}
+  - {fileID: 11400000, guid: 8eaed9554018eef478d82571d1ca80bf, type: 2}
+  - {fileID: 11400000, guid: 19f324bcb1b3f1c4693313daa65375d6, type: 2}
+  - {fileID: 11400000, guid: 7aa7c345aa60f1c47b0062ddfb8c265e, type: 2}
+  - {fileID: 11400000, guid: c1226890e6bf8634890db17c4724515b, type: 2}
+  - {fileID: 11400000, guid: 34627022b4d174e44bb910c77777a39e, type: 2}

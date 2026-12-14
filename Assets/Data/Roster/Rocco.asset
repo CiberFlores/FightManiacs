@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9efe518fc76a9294faf081c35ddc2dcc, type: 3}
+  m_Name: Rocco
+  m_EditorClassIdentifier: FightManiacs.Runtime::FightManiacs.Runtime.FighterDefinitionAsset
+  displayName: Rocco
+  styleName: Fajador
+  martialArts: Boxeo
+  description: "Boxeador de barrio: solo pu\xF1os, pero qu\xE9 pu\xF1os. Jab, directo,
+    gancho y uppercut enlazados, y un gancho que tumba a cualquiera."
+  stats: {fileID: 11400000, guid: 0df1531f8ad7a6b40b6525c191468c33, type: 2}
+  clipSet: {fileID: 11400000, guid: 5eb2097edf357914fa5738a1d32498ce, type: 2}
+  model: {fileID: 6829299900792672622, guid: d39ebd78ab301dc4688ae92077ac473f, type: 3}
+  primaryColor: {r: 1, g: 0.88, b: 0.45, a: 1}
+  visualScale: 1.02
+  portrait: {fileID: 21300000, guid: dc1de7c0c87c8c846a4760ea7df8dad8, type: 3}
+  combatIcon: {fileID: 21300000, guid: 04b2a37b07681f44481cc0a5aeb80ca1, type: 3}
+  accentColor: {r: 0, g: 0, b: 0, a: 0}
+  usesEnergyMeter: 0
+  vsImage: {fileID: 0}
+  selectionPortrait: {fileID: 21300000, guid: dc1de7c0c87c8c846a4760ea7df8dad8, type: 3}
+  quote: 
+  fighterId: rocco
+  visualReferences: 
+  presentationText: 
+  victory:
+    feminine: 0
+    victoryClip: {fileID: 0}
+    defeatClip: {fileID: 0}
+    celebrationSeconds: 0
+    cameraDistance: 0
+    cameraHeight: 0
+    focusHeight: 0
+    sideOffset: 0
+    yawToCamera: 0
+    secondaryColor: {r: 0, g: 0, b: 0, a: 0}
+    signatureSound: 
+    customFeel: {fileID: 0}
+  shownName: Rocco
+  basicMovesOnly: 0

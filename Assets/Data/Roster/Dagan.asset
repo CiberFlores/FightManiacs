@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9efe518fc76a9294faf081c35ddc2dcc, type: 3}
+  m_Name: Dagan
+  m_EditorClassIdentifier: FightManiacs.Runtime::FightManiacs.Runtime.FighterDefinitionAsset
+  displayName: Dagan
+  styleName: Todoterreno
+  martialArts: "Muay Thai + Jiu-jitsu brasile\xF1o"
+  description: Luchador completo de combate cuerpo a cuerpo. Domina las distancias
+    con golpes altos, medios y bajos, castiga con lanzadores y cadenas, y tiene agarres,
+    reversiones y contragolpes para romper la defensa del rival.
+  stats: {fileID: 11400000, guid: f74a237afd484924591fe418827c4e5a, type: 2}
+  clipSet: {fileID: 11400000, guid: 41ca42123db5ee143bbc3e022eb505c9, type: 2}
+  model: {fileID: 4928052295198365593, guid: 5c78627536164254494e9cd881b93242, type: 3}
+  primaryColor: {r: 0.2, g: 0.55, b: 0.85, a: 1}
+  visualScale: 1
+  portrait: {fileID: 21300000, guid: 62609fe9cf39a32488094fbaab153c9e, type: 3}
+  accentColor: {r: 0, g: 0, b: 0, a: 0}
+  usesEnergyMeter: 0
+  vsImage: {fileID: 0}
+  selectionPortrait: {fileID: 21300000, guid: 62609fe9cf39a32488094fbaab153c9e, type: 3}
+  quote: 
+  fighterId: dagan
+  visualReferences: 
+  presentationText: 
+  victory:
+    feminine: 0
+    victoryClip: {fileID: 0}
+    defeatClip: {fileID: 0}
+    celebrationSeconds: 0
+    cameraDistance: 0
+    cameraHeight: 0
+    focusHeight: 0
+    sideOffset: 0
+    yawToCamera: 0
+    secondaryColor: {r: 0, g: 0, b: 0, a: 0}
+    signatureSound: 
+    customFeel: {fileID: 0}
+  shownName: Dagan
+  basicMovesOnly: 0

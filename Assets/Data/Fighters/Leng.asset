@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 872a0405ea263ca45be7f7fc72d3a371, type: 3}
+  m_Name: Leng
+  m_EditorClassIdentifier: FightManiacs.Runtime::FightManiacs.Runtime.FighterStatsAsset
+  walkForwardSpeed: 40
+  walkBackSpeed: 30
+  sidestepSpeed: 28
+  radius: 270
+  headY: 1600
+  headRadius: 130
+  torsoY: 1150
+  torsoRadius: 220
+  legsY: 500
+  legsRadius: 200
+  button1Move: {fileID: 11400000, guid: 984da7092e64ebc448750b1428aa2de5, type: 2}
+  button2Move: {fileID: 11400000, guid: 079de8dfc6fb9a9428ad51ccf3884230, type: 2}
+  button3Move: {fileID: 11400000, guid: ed6f95ccb6b072f42bce7eacd20e3b29, type: 2}
+  button4Move: {fileID: 11400000, guid: 665457f96e8dc364591ddc1e50f0091a, type: 2}
+  special1Move: {fileID: 11400000, guid: fdc04f86c57608f48ae0ec7ea712cf01, type: 2}
+  special2Move: {fileID: 11400000, guid: 4306c59d2d324984a85341e1abde58ba, type: 2}
+  special3Move: {fileID: 0}
+  variantMoves:
+  - {fileID: 11400000, guid: 0f556f76ebd3928498409c366f4aac71, type: 2}
+  - {fileID: 11400000, guid: 0c7bc3868e10de344ae414c147dc74c3, type: 2}
+  - {fileID: 11400000, guid: 5d50d522b65f77d449921b58f71f94d8, type: 2}
+  - {fileID: 11400000, guid: 636be369b0006724f8f747f0f2733b67, type: 2}
+  - {fileID: 11400000, guid: 02b0f43887157e846ae58a3a00634c0f, type: 2}
