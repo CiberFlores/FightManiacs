@@ -1,0 +1,271 @@
+{
+ "size": [
+  1920,
+  1080
+ ],
+ "scale": 2,
+ "sprites": [
+  {
+   "name": "bar",
+   "x": 321,
+   "y": 911,
+   "w": 1278,
+   "h": 146,
+   "glow": true
+  },
+  {
+   "name": "cat",
+   "x": 63,
+   "y": 206,
+   "w": 420,
+   "h": 124,
+   "glow": false
+  },
+  {
+   "name": "cat_sel",
+   "x": 63,
+   "y": 206,
+   "w": 420,
+   "h": 124,
+   "glow": true
+  },
+  {
+   "name": "chain_l",
+   "x": 200,
+   "y": 30,
+   "w": 493,
+   "h": 152,
+   "glow": false
+  },
+  {
+   "name": "chain_r",
+   "x": 1227,
+   "y": 30,
+   "w": 493,
+   "h": 152,
+   "glow": false
+  },
+  {
+   "name": "dialog",
+   "x": 533,
+   "y": 335,
+   "w": 854,
+   "h": 426,
+   "glow": true
+  },
+  {
+   "name": "frame_l",
+   "x": 40,
+   "y": 135,
+   "w": 456,
+   "h": 778,
+   "glow": true
+  },
+  {
+   "name": "frame_r",
+   "x": 447,
+   "y": 125,
+   "w": 1427,
+   "h": 790,
+   "glow": true
+  },
+  {
+   "name": "header",
+   "x": 605,
+   "y": 0,
+   "w": 710,
+   "h": 155,
+   "glow": true
+  },
+  {
+   "name": "reset",
+   "x": 1376,
+   "y": 271,
+   "w": 402,
+   "h": 111,
+   "glow": true
+  },
+  {
+   "name": "reset_sel",
+   "x": 1376,
+   "y": 271,
+   "w": 402,
+   "h": 111,
+   "glow": true
+  },
+  {
+   "name": "row",
+   "x": 481,
+   "y": 264,
+   "w": 1356,
+   "h": 126,
+   "glow": false
+  },
+  {
+   "name": "row_sel",
+   "x": 481,
+   "y": 264,
+   "w": 1356,
+   "h": 126,
+   "glow": true
+  },
+  {
+   "name": "title",
+   "x": 481,
+   "y": 160,
+   "w": 571,
+   "h": 126,
+   "glow": true
+  },
+  {
+   "name": "value",
+   "x": 1348,
+   "y": 270,
+   "w": 452,
+   "h": 113,
+   "glow": false
+  },
+  {
+   "name": "value_sel",
+   "x": 1348,
+   "y": 270,
+   "w": 452,
+   "h": 113,
+   "glow": true
+  }
+ ],
+ "header": {
+  "titleAt": [
+   830,
+   70
+  ],
+  "titleSize": 110,
+  "gearAt": [
+   737,
+   70
+  ],
+  "gearSize": 78
+ },
+ "title": {
+  "iconAt": [
+   597,
+   221
+  ],
+  "iconSize": 60,
+  "textAt": [
+   668,
+   223
+  ],
+  "textSize": 78
+ },
+ "cats": {
+  "canon": [
+   273,
+   266
+  ],
+  "firstY": 266,
+  "pitch": 83,
+  "count": 7,
+  "iconX": 167,
+  "iconSize": 52,
+  "labelX": 231,
+  "labelSize": 41,
+  "hit": [
+   88,
+   -34,
+   458,
+   34
+  ]
+ },
+ "rows": {
+  "canon": [
+   1159,
+   325
+  ],
+  "firstY": 325,
+  "pitch": 91.6,
+  "visible": 6,
+  "iconX": 597,
+  "iconSize": 50,
+  "titleX": 701,
+  "titleDy": -15,
+  "titleSize": 42,
+  "descDy": 15,
+  "descSize": 23,
+  "valueCx": 1574,
+  "valueW": 280,
+  "valueSize": 42,
+  "arrowL": 1408,
+  "arrowR": 1741,
+  "arrowSize": 24,
+  "resetIconX": 1478,
+  "resetTextX": 1512,
+  "resetSize": 34,
+  "trackW": 230,
+  "trackDy": 17,
+  "infoSize": 30,
+  "infoW": 350,
+  "hit": [
+   506,
+   -35,
+   1812,
+   35
+  ],
+  "valueHit": [
+   1373,
+   -29,
+   1775,
+   29
+  ]
+ },
+ "bar": {
+  "rect": [
+   420,
+   946,
+   1080,
+   68
+  ],
+  "glyph": 50,
+  "font": 36,
+  "spacing": 190
+ },
+ "hint": {
+  "rect": [
+   500,
+   887,
+   1340,
+   48
+  ],
+  "size": 19
+ },
+ "scroll": {
+  "rect": [
+   1827,
+   292,
+   7,
+   530
+  ]
+ },
+ "dialog": {
+  "titleAt": [
+   960,
+   410
+  ],
+  "titleSize": 46,
+  "body": [
+   612,
+   446,
+   696,
+   170
+  ],
+  "bodySize": 22,
+  "buttons": [
+   790,
+   672,
+   1130,
+   672
+  ],
+  "buttonScale": 0.86,
+  "buttonSize": 34
+ }
+}

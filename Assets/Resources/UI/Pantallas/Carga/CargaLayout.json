@@ -1,0 +1,129 @@
+{
+ "size": [
+  1920,
+  1080
+ ],
+ "scale": 2,
+ "sprites": [
+  {
+   "name": "barra",
+   "x": 75,
+   "y": 941,
+   "w": 1558,
+   "h": 132,
+   "glow": true
+  },
+  {
+   "name": "emblema_calavera",
+   "x": 1427,
+   "y": 744,
+   "w": 196,
+   "h": 189,
+   "glow": true
+  },
+  {
+   "name": "emblema_sol",
+   "x": 1366,
+   "y": 727,
+   "w": 326,
+   "h": 219,
+   "glow": false
+  },
+  {
+   "name": "ficha",
+   "x": 87,
+   "y": 701,
+   "w": 1719,
+   "h": 264,
+   "glow": true
+  },
+  {
+   "name": "ficha_marco",
+   "x": 120,
+   "y": 712,
+   "w": 472,
+   "h": 238,
+   "glow": true
+  },
+  {
+   "name": "marco_l",
+   "x": 0,
+   "y": 148,
+   "w": 755,
+   "h": 571,
+   "glow": true
+  },
+  {
+   "name": "marco_r",
+   "x": 1166,
+   "y": 148,
+   "w": 754,
+   "h": 571,
+   "glow": true
+  },
+  {
+   "name": "placa_l",
+   "x": 143,
+   "y": 523,
+   "w": 538,
+   "h": 197,
+   "glow": true
+  },
+  {
+   "name": "placa_r",
+   "x": 1239,
+   "y": 523,
+   "w": 538,
+   "h": 197,
+   "glow": true
+  },
+  {
+   "name": "porcentaje",
+   "x": 1597,
+   "y": 943,
+   "w": 238,
+   "h": 130,
+   "glow": true
+  },
+  {
+   "name": "rayas",
+   "x": 0,
+   "y": 0,
+   "w": 108,
+   "h": 70,
+   "glow": true
+  },
+  {
+   "name": "rayas_barra",
+   "x": 0,
+   "y": 0,
+   "w": 128,
+   "h": 68,
+   "glow": true
+  },
+  {
+   "name": "rayas_violeta",
+   "x": 0,
+   "y": 0,
+   "w": 108,
+   "h": 70,
+   "glow": true
+  },
+  {
+   "name": "relleno",
+   "x": 106,
+   "y": 960,
+   "w": 1198,
+   "h": 94,
+   "glow": true
+  },
+  {
+   "name": "vs",
+   "x": 600,
+   "y": 170,
+   "w": 720,
+   "h": 546,
+   "glow": true
+  }
+ ]
+}

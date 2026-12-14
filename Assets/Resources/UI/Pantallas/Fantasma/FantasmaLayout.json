@@ -1,0 +1,121 @@
+{
+ "size": [
+  1920,
+  1080
+ ],
+ "scale": 2,
+ "sprites": [
+  {
+   "name": "encapuchado",
+   "x": 514,
+   "y": 0,
+   "w": 892,
+   "h": 173,
+   "glow": true
+  },
+  {
+   "name": "etiqueta",
+   "x": 290,
+   "y": 210,
+   "w": 148,
+   "h": 82,
+   "glow": true
+  },
+  {
+   "name": "fila",
+   "x": 17,
+   "y": 196,
+   "w": 442,
+   "h": 110,
+   "glow": false
+  },
+  {
+   "name": "fila_sel",
+   "x": 14,
+   "y": 502,
+   "w": 457,
+   "h": 112,
+   "glow": true
+  },
+  {
+   "name": "luchar",
+   "x": 700,
+   "y": 691,
+   "w": 560,
+   "h": 148,
+   "glow": true
+  },
+  {
+   "name": "marco_retrato",
+   "x": 100,
+   "y": 881,
+   "w": 228,
+   "h": 181,
+   "glow": false
+  },
+  {
+   "name": "marco_retrato_sel",
+   "x": 100,
+   "y": 881,
+   "w": 228,
+   "h": 181,
+   "glow": true
+  },
+  {
+   "name": "placa_l",
+   "x": 461,
+   "y": 573,
+   "w": 414,
+   "h": 140,
+   "glow": true
+  },
+  {
+   "name": "placa_r",
+   "x": 1015,
+   "y": 577,
+   "w": 452,
+   "h": 132,
+   "glow": true
+  },
+  {
+   "name": "recompensa",
+   "x": 1474,
+   "y": 319,
+   "w": 431,
+   "h": 126,
+   "glow": false
+  },
+  {
+   "name": "recompensas",
+   "x": 1445,
+   "y": 215,
+   "w": 475,
+   "h": 534,
+   "glow": true
+  },
+  {
+   "name": "tira",
+   "x": 36,
+   "y": 824,
+   "w": 1862,
+   "h": 256,
+   "glow": true
+  },
+  {
+   "name": "titulo",
+   "x": 594,
+   "y": 97,
+   "w": 732,
+   "h": 156,
+   "glow": true
+  },
+  {
+   "name": "vs",
+   "x": 846,
+   "y": 290,
+   "w": 233,
+   "h": 348,
+   "glow": true
+  }
+ ]
+}
